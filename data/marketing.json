@@ -1,14 +1,36 @@
 {
   "version": 1,
-  "generado": "2026-12-10T01:31:01Z",
+  "generado": "2026-12-11T04:25:59Z",
   "fuente": "Meta Marketing API e Instagram Graph API",
   "organico": {
     "cuenta": {
       "usuario": "boticlick.cl",
-      "seguidores": 1207
+      "seguidores": 1208
     },
     "ventana_dias": 90,
     "publicaciones": [
+      {
+        "id": "p_d7c28dd36eb12304",
+        "fecha": "2026-12-10",
+        "formato": "imagen",
+        "caption": "Todos tenemos un amigo que necesita leer esto. 😂\n\nMándaselo al tiro, a ver qué dice.\n\nAhí te la dejamos, no más. 👀\n\n📊Dato referencial: piscola con 50 ml de pisco de 35° y Coca Zero vs. una barra de proteína de 45 g.\n\n👉🏼El carrete parte en Boticlick 🔥🍻\n\n#Boticlick #Romeral #Piscola #Chile",
+        "permalink": "https://www.instagram.com/p/Dgxrn4Nxnvk/",
+        "imagen": "media/p_d7c28dd36eb12304.webp",
+        "alcance": 72,
+        "visualizaciones": 143,
+        "me_gusta": 3,
+        "comentarios": 0,
+        "compartidos": 1,
+        "guardados": 0,
+        "interacciones": 7,
+        "tasa_interaccion": 0.0972,
+        "tematicas": [
+          "destilados",
+          "cocteleria",
+          "ocasion_evento"
+        ],
+        "tipos_hook": []
+      },
       {
         "id": "p_40f46aa43515b485",
         "fecha": "2026-12-08",
@@ -16,14 +38,14 @@
         "caption": "¡En este amigo secreto todos pueden participar! 🎁❤️\n\nEste 24 de diciembre sortearemos 4 cajas navideñas de alimentos entre nuestros vecinos de Romeral.\n\nSolo tienes que pasar por Boticlick y dejar tu cupón. Es completamente gratis y no necesitas comprar nada.\n\nComparte este video con tus amigos, vecinos y familiares. 🎄\n\n👉🏼Av. Brasil 532, #Romeral",
         "permalink": "https://www.instagram.com/reel/DgsZkqXTEAt/",
         "imagen": "media/p_40f46aa43515b485.webp",
-        "alcance": 272,
-        "visualizaciones": 353,
+        "alcance": 276,
+        "visualizaciones": 357,
         "me_gusta": 6,
         "comentarios": 1,
         "compartidos": 2,
         "guardados": 0,
         "interacciones": 13,
-        "tasa_interaccion": 0.0478,
+        "tasa_interaccion": 0.0471,
         "tematicas": [],
         "tipos_hook": []
       },
@@ -34,14 +56,14 @@
         "caption": "TENEMOS CUATRO AMIGOS SECRETOS Y AÚN NO SABEMOS SUS NOMBRES. 🎁\n\nEn nuestra primera Navidad en Romeral, quisimos celebrar de una manera especial y devolver un poquito de todo el cariño que hemos recibido desde que abrimos nuestras puertas.\n\nPor eso, esta Navidad regalaremos 4 cajas navideñas. \nSí, leíste bien 🙌🏽🎄🎅\n\nSolo tienes que venir a Boticlick y rellenar tu cupón. Participar es completamente gratis y no necesitas comprar nada.\n\n📅 El 24 de diciembre sortearemos las cuatro cajas y conoceremos a nuestros amigos secretos.\n\nY aunque sea un amigo secreto, queremos que todos se enteren. Comparte esta sorpresa con tus amigos, vecinos y familiares. ❤️\n\nCon mucho cariño,\nEquipo Boticlick. 🎄\n\nAv.Brasil 532, Romeral",
         "permalink": "https://www.instagram.com/p/DgqRilNz1V0/",
         "imagen": "media/p_b8284280c6898662.webp",
-        "alcance": 238,
-        "visualizaciones": 482,
+        "alcance": 242,
+        "visualizaciones": 492,
         "me_gusta": 12,
         "comentarios": 0,
         "compartidos": 3,
         "guardados": 0,
         "interacciones": 20,
-        "tasa_interaccion": 0.084,
+        "tasa_interaccion": 0.0826,
         "tematicas": [
           "ocasion_evento"
         ],
@@ -55,7 +77,7 @@
         "permalink": "https://www.instagram.com/reel/DgkSm12zMrn/",
         "imagen": "media/p_dc664c91684d91dd.webp",
         "alcance": 1608,
-        "visualizaciones": 2233,
+        "visualizaciones": 2239,
         "me_gusta": 46,
         "comentarios": 1,
         "compartidos": 20,
@@ -75,7 +97,7 @@
         "permalink": "https://www.instagram.com/p/DgiYGEpGKWu/",
         "imagen": "media/p_5810b8465f931c24.webp",
         "alcance": 182,
-        "visualizaciones": 585,
+        "visualizaciones": 588,
         "me_gusta": 9,
         "comentarios": 2,
         "compartidos": 1,
@@ -97,14 +119,14 @@
         "caption": "Ganas de sumarnos al panorama no nos faltan, pero nos encanta ser parte de sus viernes. 🍻🙌\n\n¡El carrete parte en #Boticlick, con todo bien helado, como debe ser!🍻🥶\n\n📍 Av. Brasil 532, #Romeral. #chile",
         "permalink": "https://www.instagram.com/reel/Dgh8jIYTZkR/",
         "imagen": "media/p_44b435c3bb062c5f.webp",
-        "alcance": 1420,
-        "visualizaciones": 1782,
+        "alcance": 1424,
+        "visualizaciones": 1787,
         "me_gusta": 45,
         "comentarios": 2,
         "compartidos": 7,
         "guardados": 3,
         "interacciones": 63,
-        "tasa_interaccion": 0.0444,
+        "tasa_interaccion": 0.0442,
         "tematicas": [
           "ocasion_evento"
         ],
@@ -117,14 +139,14 @@
         "caption": "CON ESTE CALOR, ¿QUIÉN TIENE GANAS DE ESPERAR? 🥵\n\nLlegar, abrir y disfrutar.\n\nEn Boticlick, todo está bien frío. Como debe ser. 🧊 #romeral #chile #boticlick",
         "permalink": "https://www.instagram.com/reel/DgQeYS-zqfK/",
         "imagen": "media/p_606ace99114a0674.webp",
-        "alcance": 275,
-        "visualizaciones": 412,
+        "alcance": 276,
+        "visualizaciones": 413,
         "me_gusta": 7,
         "comentarios": 0,
         "compartidos": 1,
         "guardados": 0,
         "interacciones": 11,
-        "tasa_interaccion": 0.04,
+        "tasa_interaccion": 0.0399,
         "tematicas": [],
         "tipos_hook": [
           "pregunta"
@@ -137,14 +159,14 @@
         "caption": "¿LE ACHUNTAMOS A LOS TEMAS O NOS FALTÓ ALGUNO? 😂🎶\n\nHasta un gin se nos coló por ahí. 👀\n\nEtiqueta a ese amigo que tiene su chela regalona.\n\nDistintos gustos, distintos temas, pero todo bien helado. ❄️\n\nComo debe ser.🍻😎\n\n#Boticlick #Romeral #Botillería #Chile",
         "permalink": "https://www.instagram.com/reel/DgP23OMx69G/",
         "imagen": "media/p_48d459ed3a747162.webp",
-        "alcance": 3832,
-        "visualizaciones": 4389,
+        "alcance": 3834,
+        "visualizaciones": 4391,
         "me_gusta": 100,
         "comentarios": 3,
         "compartidos": 141,
         "guardados": 8,
         "interacciones": 265,
-        "tasa_interaccion": 0.0692,
+        "tasa_interaccion": 0.0691,
         "tematicas": [
           "destilados"
         ],
@@ -160,13 +182,13 @@
         "permalink": "https://www.instagram.com/reel/DgNjJtnTf1R/",
         "imagen": "media/p_8f9f09b4dd41b51b.webp",
         "alcance": 7805,
-        "visualizaciones": 9898,
+        "visualizaciones": 9904,
         "me_gusta": 176,
         "comentarios": 2,
         "compartidos": 226,
-        "guardados": 16,
-        "interacciones": 454,
-        "tasa_interaccion": 0.0582,
+        "guardados": 15,
+        "interacciones": 453,
+        "tasa_interaccion": 0.058,
         "tematicas": [
           "cerveza",
           "ocasion_evento"
@@ -388,14 +410,14 @@
         "caption": "MIENTRAS TÚ SIGUES PASANDO DE LARGO, OTROS YA ESTÁN VIVIENDO LA EXPERIENCIA. 👀💀\n\nBuenas promos, tus productos favoritos, buena onda y una energía que hace diferente cada visita.\n\nPorque aquí no se trata solo de comprar. Se trata de vivir una experiencia diferente, donde hasta una visita rápida puede terminar en una historia que contar. \n\nÉl 🐕ya se atrevió a entrar… ¿y tú, vas a seguir mirando desde afuera? 👀👻\n\n📍 Av. Brasil 532, Romeral",
         "permalink": "https://www.instagram.com/reel/DeXGwrGzHas/",
         "imagen": "media/p_eab49ed1b4e413d0.webp",
-        "alcance": 818340,
-        "visualizaciones": 949251,
-        "me_gusta": 97773,
-        "comentarios": 1163,
-        "compartidos": 26580,
-        "guardados": 4064,
-        "interacciones": 132589,
-        "tasa_interaccion": 0.162,
+        "alcance": 819518,
+        "visualizaciones": 950619,
+        "me_gusta": 97950,
+        "comentarios": 1165,
+        "compartidos": 26599,
+        "guardados": 4071,
+        "interacciones": 132803,
+        "tasa_interaccion": 0.1621,
         "tematicas": [
           "promocion"
         ],
@@ -411,7 +433,7 @@
         "permalink": "https://www.instagram.com/reel/DeH_C_8TGsZ/",
         "imagen": "media/p_4ab98f5e09d1cb3e.webp",
         "alcance": 1446,
-        "visualizaciones": 2040,
+        "visualizaciones": 2043,
         "me_gusta": 33,
         "comentarios": 1,
         "compartidos": 2,
@@ -433,7 +455,7 @@
         "permalink": "https://www.instagram.com/reel/DeAIOcEzr04/",
         "imagen": "media/p_de6ef325f50ae93b.webp",
         "alcance": 1388,
-        "visualizaciones": 1881,
+        "visualizaciones": 1882,
         "me_gusta": 22,
         "comentarios": 5,
         "compartidos": 3,
@@ -540,7 +562,7 @@
       },
       {
         "tipo_contenido": "IMAGE/FEED",
-        "publicaciones": 4,
+        "publicaciones": 5,
         "metricas_sin_dato": []
       },
       {
@@ -553,7 +575,7 @@
       "alcance": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 818340,
+          "valor": 819518,
           "posicion": 1
         },
         {
@@ -563,7 +585,7 @@
         },
         {
           "id": "p_48d459ed3a747162",
-          "valor": 3832,
+          "valor": 3834,
           "posicion": 3
         },
         {
@@ -583,7 +605,7 @@
         },
         {
           "id": "p_44b435c3bb062c5f",
-          "valor": 1420,
+          "valor": 1424,
           "posicion": 7
         },
         {
@@ -605,37 +627,37 @@
       "visualizaciones": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 949251,
+          "valor": 950619,
           "posicion": 1
         },
         {
           "id": "p_8f9f09b4dd41b51b",
-          "valor": 9898,
+          "valor": 9904,
           "posicion": 2
         },
         {
           "id": "p_48d459ed3a747162",
-          "valor": 4389,
+          "valor": 4391,
           "posicion": 3
         },
         {
           "id": "p_dc664c91684d91dd",
-          "valor": 2233,
+          "valor": 2239,
           "posicion": 4
         },
         {
           "id": "p_4ab98f5e09d1cb3e",
-          "valor": 2040,
+          "valor": 2043,
           "posicion": 5
         },
         {
           "id": "p_de6ef325f50ae93b",
-          "valor": 1881,
+          "valor": 1882,
           "posicion": 6
         },
         {
           "id": "p_44b435c3bb062c5f",
-          "valor": 1782,
+          "valor": 1787,
           "posicion": 7
         },
         {
@@ -657,27 +679,27 @@
       "tasa_interaccion": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 0.162,
+          "valor": 0.1621,
           "posicion": 1
+        },
+        {
+          "id": "p_d7c28dd36eb12304",
+          "valor": 0.0972,
+          "posicion": 2
         },
         {
           "id": "p_5810b8465f931c24",
           "valor": 0.0934,
-          "posicion": 2
+          "posicion": 3
         },
         {
           "id": "p_0d90ef892e101041",
           "valor": 0.0923,
-          "posicion": 3
+          "posicion": 4
         },
         {
           "id": "p_78e05bcdddfe312d",
           "valor": 0.0884,
-          "posicion": 4
-        },
-        {
-          "id": "p_b8284280c6898662",
-          "valor": 0.084,
           "posicion": 5
         },
         {
@@ -686,30 +708,30 @@
           "posicion": 6
         },
         {
+          "id": "p_b8284280c6898662",
+          "valor": 0.0826,
+          "posicion": 7
+        },
+        {
           "id": "p_ade0eb0b07d994d0",
           "valor": 0.073,
-          "posicion": 7
+          "posicion": 8
         },
         {
           "id": "p_aceb1f08095f8431",
           "valor": 0.0703,
-          "posicion": 8
+          "posicion": 9
         },
         {
           "id": "p_7bf4a8b19773ecb2",
           "valor": 0.0702,
-          "posicion": 9
-        },
-        {
-          "id": "p_48d459ed3a747162",
-          "valor": 0.0692,
           "posicion": 10
         }
       ],
       "compartidos": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 26580,
+          "valor": 26599,
           "posicion": 1
         },
         {
@@ -761,12 +783,12 @@
       "guardados": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 4064,
+          "valor": 4071,
           "posicion": 1
         },
         {
           "id": "p_8f9f09b4dd41b51b",
-          "valor": 16,
+          "valor": 15,
           "posicion": 2
         },
         {
@@ -825,18 +847,18 @@
           },
           {
             "grupo": "imagen",
-            "n": 4,
-            "mediana_alcance": 216.5,
-            "mediana_visualizaciones": 448.5,
-            "mediana_tasa_interaccion": 0.0772,
-            "mediana_compartidos": 0.5,
-            "mediana_guardados": 0.0
+            "n": 5,
+            "mediana_alcance": 195,
+            "mediana_visualizaciones": 415,
+            "mediana_tasa_interaccion": 0.0826,
+            "mediana_compartidos": 1,
+            "mediana_guardados": 0
           },
           {
             "grupo": "carrusel",
             "n": 4,
             "mediana_alcance": 180.0,
-            "mediana_visualizaciones": 515.5,
+            "mediana_visualizaciones": 517.0,
             "mediana_tasa_interaccion": 0.0782,
             "mediana_compartidos": 1.0,
             "mediana_guardados": 0.0
@@ -855,18 +877,27 @@
           {
             "grupo": "martes",
             "n": 5,
-            "mediana_alcance": 272,
+            "mediana_alcance": 276,
             "mediana_visualizaciones": 382,
-            "mediana_tasa_interaccion": 0.0478,
+            "mediana_tasa_interaccion": 0.0471,
+            "mediana_compartidos": 1,
+            "mediana_guardados": 0
+          },
+          {
+            "grupo": "jueves",
+            "n": 3,
+            "mediana_alcance": 331,
+            "mediana_visualizaciones": 818,
+            "mediana_tasa_interaccion": 0.0665,
             "mediana_compartidos": 1,
             "mediana_guardados": 0
           },
           {
             "grupo": "lunes",
             "n": 2,
-            "mediana_alcance": 842.0,
-            "mediana_visualizaciones": 1261.0,
-            "mediana_tasa_interaccion": 0.0569,
+            "mediana_alcance": 844.0,
+            "mediana_visualizaciones": 1267.5,
+            "mediana_tasa_interaccion": 0.0562,
             "mediana_compartidos": 2.5,
             "mediana_guardados": 1.0
           },
@@ -874,45 +905,36 @@
             "grupo": "sábado",
             "n": 2,
             "mediana_alcance": 901.5,
-            "mediana_visualizaciones": 1324.0,
+            "mediana_visualizaciones": 1327.0,
             "mediana_tasa_interaccion": 0.0704,
             "mediana_compartidos": 10.0,
             "mediana_guardados": 2.0
           },
           {
-            "grupo": "jueves",
-            "n": 2,
-            "mediana_alcance": 4068.0,
-            "mediana_visualizaciones": 5358.0,
-            "mediana_tasa_interaccion": 0.0623,
-            "mediana_compartidos": 113.5,
-            "mediana_guardados": 8.0
-          },
-          {
             "grupo": "domingo",
             "n": 2,
-            "mediana_alcance": 409441.5,
-            "mediana_visualizaciones": 475082.5,
+            "mediana_alcance": 410030.5,
+            "mediana_visualizaciones": 475766.5,
             "mediana_tasa_interaccion": 0.1252,
-            "mediana_compartidos": 13296.5,
-            "mediana_guardados": 2033.5
+            "mediana_compartidos": 13306.0,
+            "mediana_guardados": 2037.0
           }
         ],
         "franja_horaria": [
           {
             "grupo": "tarde (12-19h)",
-            "n": 21,
-            "mediana_alcance": 331,
-            "mediana_visualizaciones": 689,
-            "mediana_tasa_interaccion": 0.0582,
-            "mediana_compartidos": 1,
-            "mediana_guardados": 0
+            "n": 22,
+            "mediana_alcance": 303.5,
+            "mediana_visualizaciones": 638.5,
+            "mediana_tasa_interaccion": 0.0623,
+            "mediana_compartidos": 1.0,
+            "mediana_guardados": 0.0
           },
           {
             "grupo": "mañana (6-12h)",
             "n": 3,
             "mediana_alcance": 1608,
-            "mediana_visualizaciones": 2233,
+            "mediana_visualizaciones": 2239,
             "mediana_tasa_interaccion": 0.0485,
             "mediana_compartidos": 20,
             "mediana_guardados": 4
@@ -930,18 +952,18 @@
         "tematica": [
           {
             "grupo": "ocasion_evento",
-            "n": 11,
-            "mediana_alcance": 543,
-            "mediana_visualizaciones": 914,
-            "mediana_tasa_interaccion": 0.055,
-            "mediana_compartidos": 2,
-            "mediana_guardados": 1
+            "n": 12,
+            "mediana_alcance": 505.5,
+            "mediana_visualizaciones": 801.5,
+            "mediana_tasa_interaccion": 0.0565,
+            "mediana_compartidos": 2.0,
+            "mediana_guardados": 0.5
           },
           {
             "grupo": "sin_tema_detectado",
             "n": 7,
-            "mediana_alcance": 272,
-            "mediana_visualizaciones": 412,
+            "mediana_alcance": 276,
+            "mediana_visualizaciones": 413,
             "mediana_tasa_interaccion": 0.0665,
             "mediana_compartidos": 1,
             "mediana_guardados": 0
@@ -965,6 +987,15 @@
             "mediana_guardados": 0.5
           },
           {
+            "grupo": "destilados",
+            "n": 2,
+            "mediana_alcance": 1953.0,
+            "mediana_visualizaciones": 2267.0,
+            "mediana_tasa_interaccion": 0.0832,
+            "mediana_compartidos": 71.0,
+            "mediana_guardados": 4.0
+          },
+          {
             "grupo": "sorteo",
             "n": 2,
             "mediana_alcance": 1183.5,
@@ -974,28 +1005,28 @@
             "mediana_guardados": 1.0
           },
           {
-            "grupo": "destilados",
+            "grupo": "cocteleria",
             "n": 1,
-            "mediana_alcance": 3832,
-            "mediana_visualizaciones": 4389,
-            "mediana_tasa_interaccion": 0.0692,
-            "mediana_compartidos": 141,
-            "mediana_guardados": 8
+            "mediana_alcance": 72,
+            "mediana_visualizaciones": 143,
+            "mediana_tasa_interaccion": 0.0972,
+            "mediana_compartidos": 1,
+            "mediana_guardados": 0
           },
           {
             "grupo": "cerveza",
             "n": 1,
             "mediana_alcance": 7805,
-            "mediana_visualizaciones": 9898,
-            "mediana_tasa_interaccion": 0.0582,
+            "mediana_visualizaciones": 9904,
+            "mediana_tasa_interaccion": 0.058,
             "mediana_compartidos": 226,
-            "mediana_guardados": 16
+            "mediana_guardados": 15
           },
           {
             "grupo": "vino_espumante",
             "n": 1,
             "mediana_alcance": 1446,
-            "mediana_visualizaciones": 2040,
+            "mediana_visualizaciones": 2043,
             "mediana_tasa_interaccion": 0.0297,
             "mediana_compartidos": 2,
             "mediana_guardados": 2
@@ -1004,12 +1035,12 @@
         "tipo_hook": [
           {
             "grupo": "otro",
-            "n": 11,
-            "mediana_alcance": 272,
-            "mediana_visualizaciones": 482,
-            "mediana_tasa_interaccion": 0.0582,
-            "mediana_compartidos": 2,
-            "mediana_guardados": 0
+            "n": 12,
+            "mediana_alcance": 259.0,
+            "mediana_visualizaciones": 469.0,
+            "mediana_tasa_interaccion": 0.0641,
+            "mediana_compartidos": 2.0,
+            "mediana_guardados": 0.0
           },
           {
             "grupo": "intriga",
@@ -1023,9 +1054,9 @@
           {
             "grupo": "pregunta",
             "n": 2,
-            "mediana_alcance": 2053.5,
-            "mediana_visualizaciones": 2400.5,
-            "mediana_tasa_interaccion": 0.0546,
+            "mediana_alcance": 2055.0,
+            "mediana_visualizaciones": 2402.0,
+            "mediana_tasa_interaccion": 0.0545,
             "mediana_compartidos": 71.0,
             "mediana_guardados": 4.0
           },
@@ -1042,12 +1073,12 @@
         "largo_caption": [
           {
             "grupo": "medio (100-300)",
-            "n": 13,
-            "mediana_alcance": 331,
-            "mediana_visualizaciones": 689,
-            "mediana_tasa_interaccion": 0.0582,
-            "mediana_compartidos": 1,
-            "mediana_guardados": 0
+            "n": 14,
+            "mediana_alcance": 303.5,
+            "mediana_visualizaciones": 638.5,
+            "mediana_tasa_interaccion": 0.0623,
+            "mediana_compartidos": 1.0,
+            "mediana_guardados": 0.0
           },
           {
             "grupo": "largo (>300)",
@@ -1062,7 +1093,7 @@
             "grupo": "corto (<100)",
             "n": 2,
             "mediana_alcance": 1527.0,
-            "mediana_visualizaciones": 2136.5,
+            "mediana_visualizaciones": 2141.0,
             "mediana_tasa_interaccion": 0.0391,
             "mediana_compartidos": 11.0,
             "mediana_guardados": 3.0
@@ -1080,23 +1111,23 @@
         },
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, el formato «carrusel» tiene mayor mediana de tasa de interacción (7.8%, n=4) que «reel» (4.7%, n=17)."
+          "texto": "En la muestra, el formato «imagen» tiene mayor mediana de tasa de interacción (8.3%, n=5) que «reel» (4.7%, n=17)."
         },
         {
           "tipo": "hipotesis",
-          "texto": "Podría convenir priorizar el formato «carrusel» para tasa de interacción — muestra pequeña, validar con más publicaciones."
+          "texto": "Podría convenir priorizar el formato «imagen» para tasa de interacción; correlación observada, no prueba causalidad."
         },
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, la temática «promocion» tiene mayor mediana de alcance (1.290, n=4) que «sin_tema_detectado» (272, n=7)."
+          "texto": "En la muestra, la temática «destilados» tiene mayor mediana de alcance (1.953, n=2) que «sin_tema_detectado» (276, n=7)."
         },
         {
           "tipo": "hipotesis",
-          "texto": "Podría convenir priorizar la temática «promocion» para alcance — muestra pequeña, validar con más publicaciones."
+          "texto": "Podría convenir priorizar la temática «destilados» para alcance — muestra pequeña, validar con más publicaciones."
         },
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, el tipo de hook «otro» tiene mayor mediana de tasa de interacción (5.8%, n=11) que «emoji_inicial» (3.6%, n=2)."
+          "texto": "En la muestra, el tipo de hook «otro» tiene mayor mediana de tasa de interacción (6.4%, n=12) que «emoji_inicial» (3.6%, n=2)."
         },
         {
           "tipo": "hipotesis",
@@ -1104,7 +1135,7 @@
         },
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, la franja horaria «mañana (6-12h)» tiene mayor mediana de alcance (1.608, n=3) que «tarde (12-19h)» (331, n=21)."
+          "texto": "En la muestra, la franja horaria «mañana (6-12h)» tiene mayor mediana de alcance (1.608, n=3) que «tarde (12-19h)» (304, n=22)."
         },
         {
           "tipo": "hipotesis",
@@ -1137,7 +1168,7 @@
       "limitaciones": [
         "No se analizó visualmente el contenido de los videos ni de las imágenes: solo metadatos, portadas y captions.",
         "Las métricas por publicación son acumuladas desde su publicación: las más recientes tienen menos tiempo de exposición.",
-        "Muestra de 25 publicaciones; las diferencias entre grupos pequeños pueden ser azar."
+        "Muestra de 26 publicaciones; las diferencias entre grupos pequeños pueden ser azar."
       ]
     },
     "seguidores_diarios": [
@@ -3978,7 +4009,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 218,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -3986,7 +4017,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 218,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -3994,7 +4025,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 218,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4002,7 +4033,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 218,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4010,7 +4041,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 218,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4018,7 +4049,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 218,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4026,7 +4057,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 218,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4034,7 +4065,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 218,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4042,7 +4073,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 218,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4050,7 +4081,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 218,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4058,7 +4089,7 @@
         "ganados": 0,
         "perdidos": 2,
         "neto": -2,
-        "total_estimado": 217,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4066,7 +4097,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 215,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4074,7 +4105,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 215,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4082,7 +4113,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 215,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4090,7 +4121,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 215,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4098,7 +4129,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 215,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4106,7 +4137,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 215,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4114,7 +4145,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 215,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4122,7 +4153,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 214,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4130,7 +4161,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 214,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4138,7 +4169,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4146,7 +4177,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4154,7 +4185,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4162,7 +4193,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4170,7 +4201,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4178,7 +4209,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4186,7 +4217,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4194,7 +4225,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4202,7 +4233,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 212,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4210,7 +4241,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 212,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4218,7 +4249,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 212,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4226,7 +4257,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 212,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4234,7 +4265,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4242,7 +4273,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4250,7 +4281,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 213,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4258,7 +4289,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 212,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4266,7 +4297,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 212,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4274,7 +4305,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 212,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4282,7 +4313,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4290,7 +4321,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4298,7 +4329,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4306,7 +4337,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4314,7 +4345,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4322,7 +4353,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4330,7 +4361,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4338,7 +4369,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4346,7 +4377,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4354,7 +4385,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4362,7 +4393,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4370,7 +4401,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4378,7 +4409,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4386,7 +4417,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4394,7 +4425,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4402,7 +4433,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4410,7 +4441,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4418,7 +4449,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4426,7 +4457,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 211,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4434,7 +4465,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 210,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4442,7 +4473,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 210,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4450,7 +4481,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 210,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4458,7 +4489,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 210,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4466,7 +4497,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4474,7 +4505,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4482,7 +4513,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4490,7 +4521,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4498,7 +4529,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4506,7 +4537,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4514,7 +4545,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4522,7 +4553,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4530,7 +4561,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4538,7 +4569,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4546,7 +4577,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4554,7 +4585,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4562,7 +4593,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4570,7 +4601,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4578,7 +4609,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4586,7 +4617,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4594,7 +4625,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4602,7 +4633,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4610,7 +4641,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4618,7 +4649,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4626,7 +4657,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4634,7 +4665,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4642,7 +4673,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4650,7 +4681,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4658,7 +4689,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4666,7 +4697,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4674,7 +4705,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4682,7 +4713,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4690,7 +4721,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4698,7 +4729,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4706,7 +4737,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4714,7 +4745,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4722,7 +4753,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4730,7 +4761,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4738,7 +4769,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4746,7 +4777,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4754,7 +4785,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4762,7 +4793,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4770,7 +4801,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4778,7 +4809,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4786,7 +4817,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4794,7 +4825,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4802,7 +4833,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4810,7 +4841,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4818,7 +4849,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4826,7 +4857,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4834,7 +4865,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4842,7 +4873,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4850,7 +4881,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4858,7 +4889,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4866,7 +4897,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4874,7 +4905,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4882,7 +4913,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4890,7 +4921,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4898,7 +4929,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 210,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4906,7 +4937,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 210,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4914,7 +4945,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4922,7 +4953,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4930,7 +4961,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4938,7 +4969,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4946,7 +4977,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4954,7 +4985,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 209,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4962,7 +4993,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4970,7 +5001,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4978,7 +5009,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4986,7 +5017,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -4994,7 +5025,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5002,7 +5033,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5010,7 +5041,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5018,7 +5049,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5026,7 +5057,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5034,7 +5065,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5042,7 +5073,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5050,7 +5081,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5058,7 +5089,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5066,7 +5097,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5074,7 +5105,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5082,7 +5113,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5090,7 +5121,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5098,7 +5129,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5106,7 +5137,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5114,7 +5145,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5122,7 +5153,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5130,7 +5161,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5138,7 +5169,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5146,7 +5177,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5154,7 +5185,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5162,7 +5193,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5170,7 +5201,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5178,7 +5209,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5186,7 +5217,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5194,7 +5225,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5202,7 +5233,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5210,7 +5241,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5218,7 +5249,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5226,7 +5257,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5234,7 +5265,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5242,7 +5273,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5250,7 +5281,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5258,7 +5289,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5266,7 +5297,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5274,7 +5305,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5282,7 +5313,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5290,7 +5321,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5298,7 +5329,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5306,7 +5337,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5314,7 +5345,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5322,7 +5353,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5330,7 +5361,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5338,7 +5369,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5346,7 +5377,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5354,7 +5385,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5362,7 +5393,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5370,7 +5401,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 206,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5378,7 +5409,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5386,7 +5417,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5394,7 +5425,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5402,7 +5433,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5410,7 +5441,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5418,7 +5449,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5426,7 +5457,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5434,7 +5465,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5442,7 +5473,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5450,7 +5481,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5458,7 +5489,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5466,7 +5497,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5474,7 +5505,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5482,7 +5513,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5490,7 +5521,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5498,7 +5529,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5506,7 +5537,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5514,7 +5545,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5522,7 +5553,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5530,7 +5561,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5538,7 +5569,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5546,7 +5577,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5554,7 +5585,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5562,7 +5593,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5570,7 +5601,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5578,7 +5609,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5586,7 +5617,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5594,7 +5625,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5602,7 +5633,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5610,7 +5641,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5618,7 +5649,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5626,7 +5657,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5634,7 +5665,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 207,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5642,7 +5673,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5650,7 +5681,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5658,7 +5689,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5666,7 +5697,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5674,7 +5705,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5682,7 +5713,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5690,7 +5721,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5698,7 +5729,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5706,7 +5737,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5714,7 +5745,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5722,7 +5753,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5730,7 +5761,7 @@
         "ganados": 9,
         "perdidos": 1,
         "neto": 8,
-        "total_estimado": 208,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5738,7 +5769,7 @@
         "ganados": 3,
         "perdidos": 0,
         "neto": 3,
-        "total_estimado": 216,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5746,7 +5777,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 219,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5754,7 +5785,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 220,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5762,7 +5793,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 220,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5770,7 +5801,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 221,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5778,7 +5809,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 222,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5786,7 +5817,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 223,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5794,7 +5825,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5802,7 +5833,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5810,7 +5841,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5818,7 +5849,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5826,7 +5857,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5834,7 +5865,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5842,7 +5873,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5850,7 +5881,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5858,7 +5889,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5866,7 +5897,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5874,7 +5905,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5882,7 +5913,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5890,7 +5921,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5898,7 +5929,7 @@
         "ganados": 1,
         "perdidos": 1,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5906,7 +5937,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5914,7 +5945,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5922,7 +5953,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5930,7 +5961,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5938,7 +5969,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5946,7 +5977,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 224,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5954,7 +5985,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5962,7 +5993,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5970,7 +6001,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5978,7 +6009,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5986,7 +6017,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -5994,7 +6025,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6002,7 +6033,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6010,7 +6041,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6018,7 +6049,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6026,7 +6057,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6034,7 +6065,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6042,7 +6073,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6050,7 +6081,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6058,7 +6089,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6066,7 +6097,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6074,7 +6105,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6082,7 +6113,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6090,7 +6121,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6098,7 +6129,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6106,7 +6137,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6114,7 +6145,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6122,7 +6153,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6130,7 +6161,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6138,7 +6169,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 225,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6146,7 +6177,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6154,7 +6185,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6162,7 +6193,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6170,7 +6201,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 226,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6178,7 +6209,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6186,7 +6217,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6194,7 +6225,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6202,7 +6233,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6210,7 +6241,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6218,7 +6249,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6226,7 +6257,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6234,7 +6265,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6242,7 +6273,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6250,7 +6281,7 @@
         "ganados": 8,
         "perdidos": 0,
         "neto": 8,
-        "total_estimado": 227,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6258,7 +6289,7 @@
         "ganados": 5,
         "perdidos": 0,
         "neto": 5,
-        "total_estimado": 235,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6266,7 +6297,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 240,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6274,7 +6305,7 @@
         "ganados": 3,
         "perdidos": 0,
         "neto": 3,
-        "total_estimado": 242,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6282,7 +6313,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 245,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6290,7 +6321,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 247,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6298,7 +6329,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 247,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6306,7 +6337,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 247,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6314,7 +6345,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 247,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6322,7 +6353,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 246,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6330,7 +6361,7 @@
         "ganados": 10,
         "perdidos": 0,
         "neto": 10,
-        "total_estimado": 248,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6338,7 +6369,7 @@
         "ganados": 9,
         "perdidos": 0,
         "neto": 9,
-        "total_estimado": 258,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6346,7 +6377,7 @@
         "ganados": 6,
         "perdidos": 0,
         "neto": 6,
-        "total_estimado": 267,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6354,7 +6385,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 273,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6362,7 +6393,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 274,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6370,7 +6401,7 @@
         "ganados": 3,
         "perdidos": 0,
         "neto": 3,
-        "total_estimado": 275,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6378,7 +6409,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 278,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6386,7 +6417,7 @@
         "ganados": 33,
         "perdidos": 1,
         "neto": 32,
-        "total_estimado": 280,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6394,7 +6425,7 @@
         "ganados": 43,
         "perdidos": 0,
         "neto": 43,
-        "total_estimado": 312,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6402,7 +6433,7 @@
         "ganados": 29,
         "perdidos": 1,
         "neto": 28,
-        "total_estimado": 355,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6410,7 +6441,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 383,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6418,7 +6449,7 @@
         "ganados": 8,
         "perdidos": 1,
         "neto": 7,
-        "total_estimado": 383,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6426,7 +6457,7 @@
         "ganados": 4,
         "perdidos": 0,
         "neto": 4,
-        "total_estimado": 390,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6434,7 +6465,7 @@
         "ganados": 4,
         "perdidos": 0,
         "neto": 4,
-        "total_estimado": 394,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6442,7 +6473,7 @@
         "ganados": 12,
         "perdidos": 1,
         "neto": 11,
-        "total_estimado": 398,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6450,7 +6481,7 @@
         "ganados": 12,
         "perdidos": 0,
         "neto": 12,
-        "total_estimado": 409,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6458,7 +6489,7 @@
         "ganados": 8,
         "perdidos": 1,
         "neto": 7,
-        "total_estimado": 421,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6466,7 +6497,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 428,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6474,7 +6505,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 428,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6482,7 +6513,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 429,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6490,7 +6521,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 429,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6498,7 +6529,7 @@
         "ganados": 8,
         "perdidos": 0,
         "neto": 8,
-        "total_estimado": 430,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6506,7 +6537,7 @@
         "ganados": 9,
         "perdidos": 0,
         "neto": 9,
-        "total_estimado": 438,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6514,7 +6545,7 @@
         "ganados": 7,
         "perdidos": 1,
         "neto": 6,
-        "total_estimado": 447,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6522,7 +6553,7 @@
         "ganados": 3,
         "perdidos": 0,
         "neto": 3,
-        "total_estimado": 453,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6530,7 +6561,7 @@
         "ganados": 7,
         "perdidos": 0,
         "neto": 7,
-        "total_estimado": 456,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6538,7 +6569,7 @@
         "ganados": 6,
         "perdidos": 1,
         "neto": 5,
-        "total_estimado": 463,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6546,7 +6577,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 468,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6554,7 +6585,7 @@
         "ganados": 3,
         "perdidos": 1,
         "neto": 2,
-        "total_estimado": 469,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6562,7 +6593,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 471,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6570,7 +6601,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 472,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6578,7 +6609,7 @@
         "ganados": 0,
         "perdidos": 2,
         "neto": -2,
-        "total_estimado": 472,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6586,7 +6617,7 @@
         "ganados": 15,
         "perdidos": 0,
         "neto": 15,
-        "total_estimado": 470,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6594,7 +6625,7 @@
         "ganados": 8,
         "perdidos": 0,
         "neto": 8,
-        "total_estimado": 485,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6602,7 +6633,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 493,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6610,7 +6641,7 @@
         "ganados": 5,
         "perdidos": 0,
         "neto": 5,
-        "total_estimado": 492,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6618,7 +6649,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 497,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6626,7 +6657,7 @@
         "ganados": 2,
         "perdidos": 1,
         "neto": 1,
-        "total_estimado": 498,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6634,7 +6665,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 499,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6642,7 +6673,7 @@
         "ganados": 1,
         "perdidos": 2,
         "neto": -1,
-        "total_estimado": 500,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6650,7 +6681,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 499,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6658,7 +6689,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 499,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6666,7 +6697,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 499,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6674,7 +6705,7 @@
         "ganados": 6,
         "perdidos": 0,
         "neto": 6,
-        "total_estimado": 501,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6682,7 +6713,7 @@
         "ganados": 3,
         "perdidos": 1,
         "neto": 2,
-        "total_estimado": 507,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6690,7 +6721,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 509,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6698,7 +6729,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 511,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6706,7 +6737,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 511,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6714,7 +6745,7 @@
         "ganados": 0,
         "perdidos": 2,
         "neto": -2,
-        "total_estimado": 512,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6722,7 +6753,7 @@
         "ganados": 4,
         "perdidos": 0,
         "neto": 4,
-        "total_estimado": 510,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6730,7 +6761,7 @@
         "ganados": 3,
         "perdidos": 0,
         "neto": 3,
-        "total_estimado": 514,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6738,7 +6769,7 @@
         "ganados": 59,
         "perdidos": 0,
         "neto": 59,
-        "total_estimado": 517,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6746,7 +6777,7 @@
         "ganados": 466,
         "perdidos": 3,
         "neto": 463,
-        "total_estimado": 576,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6754,7 +6785,7 @@
         "ganados": 16,
         "perdidos": 1,
         "neto": 15,
-        "total_estimado": 1039,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6762,7 +6793,7 @@
         "ganados": 2,
         "perdidos": 3,
         "neto": -1,
-        "total_estimado": 1054,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6770,7 +6801,7 @@
         "ganados": 0,
         "perdidos": 3,
         "neto": -3,
-        "total_estimado": 1053,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6778,7 +6809,7 @@
         "ganados": 2,
         "perdidos": 4,
         "neto": -2,
-        "total_estimado": 1050,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6786,7 +6817,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 1048,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6794,7 +6825,7 @@
         "ganados": 2,
         "perdidos": 2,
         "neto": 0,
-        "total_estimado": 1047,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6802,7 +6833,7 @@
         "ganados": 2,
         "perdidos": 2,
         "neto": 0,
-        "total_estimado": 1047,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6810,7 +6841,7 @@
         "ganados": 0,
         "perdidos": 2,
         "neto": -2,
-        "total_estimado": 1047,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6818,7 +6849,7 @@
         "ganados": 3,
         "perdidos": 0,
         "neto": 3,
-        "total_estimado": 1045,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6826,7 +6857,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 1048,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6834,7 +6865,7 @@
         "ganados": 0,
         "perdidos": 0,
         "neto": 0,
-        "total_estimado": 1047,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6842,7 +6873,7 @@
         "ganados": 4,
         "perdidos": 0,
         "neto": 4,
-        "total_estimado": 1047,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6850,7 +6881,7 @@
         "ganados": 0,
         "perdidos": 2,
         "neto": -2,
-        "total_estimado": 1051,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6858,7 +6889,7 @@
         "ganados": 3,
         "perdidos": 1,
         "neto": 2,
-        "total_estimado": 1049,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6866,7 +6897,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 1051,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6874,7 +6905,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 1052,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6882,7 +6913,7 @@
         "ganados": 10,
         "perdidos": 0,
         "neto": 10,
-        "total_estimado": 1053,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6890,7 +6921,7 @@
         "ganados": 6,
         "perdidos": 1,
         "neto": 5,
-        "total_estimado": 1063,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6898,7 +6929,7 @@
         "ganados": 29,
         "perdidos": 0,
         "neto": 29,
-        "total_estimado": 1068,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6906,7 +6937,7 @@
         "ganados": 22,
         "perdidos": 2,
         "neto": 20,
-        "total_estimado": 1097,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6914,7 +6945,7 @@
         "ganados": 18,
         "perdidos": 1,
         "neto": 17,
-        "total_estimado": 1117,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6922,7 +6953,7 @@
         "ganados": 1,
         "perdidos": 4,
         "neto": -3,
-        "total_estimado": 1134,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6930,7 +6961,7 @@
         "ganados": 6,
         "perdidos": 1,
         "neto": 5,
-        "total_estimado": 1131,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6938,7 +6969,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 1136,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6946,7 +6977,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 1138,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6954,7 +6985,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 1137,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6962,7 +6993,7 @@
         "ganados": 2,
         "perdidos": 1,
         "neto": 1,
-        "total_estimado": 1138,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6970,7 +7001,7 @@
         "ganados": 2,
         "perdidos": 1,
         "neto": 1,
-        "total_estimado": 1139,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6978,7 +7009,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 1140,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6986,7 +7017,7 @@
         "ganados": 2,
         "perdidos": 1,
         "neto": 1,
-        "total_estimado": 1139,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -6994,7 +7025,7 @@
         "ganados": 1,
         "perdidos": 1,
         "neto": 0,
-        "total_estimado": 1140,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7002,7 +7033,7 @@
         "ganados": 1,
         "perdidos": 2,
         "neto": -1,
-        "total_estimado": 1140,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7010,7 +7041,7 @@
         "ganados": 0,
         "perdidos": 1,
         "neto": -1,
-        "total_estimado": 1139,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7018,7 +7049,7 @@
         "ganados": 4,
         "perdidos": 0,
         "neto": 4,
-        "total_estimado": 1138,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7026,7 +7057,7 @@
         "ganados": 1,
         "perdidos": 1,
         "neto": 0,
-        "total_estimado": 1142,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7034,7 +7065,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 1142,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7042,7 +7073,7 @@
         "ganados": 1,
         "perdidos": 2,
         "neto": -1,
-        "total_estimado": 1144,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7050,7 +7081,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 1143,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7058,7 +7089,7 @@
         "ganados": 1,
         "perdidos": 0,
         "neto": 1,
-        "total_estimado": 1145,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7066,7 +7097,7 @@
         "ganados": 3,
         "perdidos": 0,
         "neto": 3,
-        "total_estimado": 1146,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7074,7 +7105,7 @@
         "ganados": 2,
         "perdidos": 3,
         "neto": -1,
-        "total_estimado": 1149,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7082,7 +7113,7 @@
         "ganados": 3,
         "perdidos": 2,
         "neto": 1,
-        "total_estimado": 1148,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7090,7 +7121,7 @@
         "ganados": 4,
         "perdidos": 0,
         "neto": 4,
-        "total_estimado": 1149,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7098,7 +7129,7 @@
         "ganados": 3,
         "perdidos": 0,
         "neto": 3,
-        "total_estimado": 1153,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7106,7 +7137,7 @@
         "ganados": 4,
         "perdidos": 1,
         "neto": 3,
-        "total_estimado": 1156,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7114,7 +7145,7 @@
         "ganados": 5,
         "perdidos": 1,
         "neto": 4,
-        "total_estimado": 1159,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7122,7 +7153,7 @@
         "ganados": 10,
         "perdidos": 0,
         "neto": 10,
-        "total_estimado": 1163,
+        "total_estimado": null,
         "estado": "provisional"
       },
       {
@@ -7130,7 +7161,7 @@
         "ganados": 11,
         "perdidos": 1,
         "neto": 10,
-        "total_estimado": 1173,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7138,7 +7169,7 @@
         "ganados": 4,
         "perdidos": 1,
         "neto": 3,
-        "total_estimado": 1183,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7146,7 +7177,7 @@
         "ganados": 3,
         "perdidos": 2,
         "neto": 1,
-        "total_estimado": 1186,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7154,7 +7185,7 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 1187,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7162,7 +7193,7 @@
         "ganados": 1,
         "perdidos": 1,
         "neto": 0,
-        "total_estimado": 1189,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7170,7 +7201,7 @@
         "ganados": 5,
         "perdidos": 0,
         "neto": 5,
-        "total_estimado": 1189,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7178,7 +7209,7 @@
         "ganados": 6,
         "perdidos": 2,
         "neto": 4,
-        "total_estimado": 1194,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7186,7 +7217,7 @@
         "ganados": 5,
         "perdidos": 3,
         "neto": 2,
-        "total_estimado": 1198,
+        "total_estimado": null,
         "estado": "completo"
       },
       {
@@ -7194,7 +7225,7 @@
         "ganados": 6,
         "perdidos": 1,
         "neto": 5,
-        "total_estimado": 1200,
+        "total_estimado": null,
         "estado": "provisional"
       },
       {
@@ -7202,7 +7233,23 @@
         "ganados": 2,
         "perdidos": 0,
         "neto": 2,
-        "total_estimado": 1205,
+        "total_estimado": null,
+        "estado": "completo"
+      },
+      {
+        "fecha": "2026-12-09",
+        "ganados": 2,
+        "perdidos": 0,
+        "neto": 2,
+        "total_estimado": null,
+        "estado": "provisional"
+      },
+      {
+        "fecha": "2026-12-10",
+        "ganados": null,
+        "perdidos": null,
+        "neto": null,
+        "total_estimado": null,
         "estado": "provisional"
       }
     ]
@@ -7224,20 +7271,14 @@
         "interacciones": 130
       },
       "90d": {
-        "alcance": 34981,
-        "impresiones": 77484,
-        "ctr": 2.5425,
-        "ctr_enlace": 2.3218,
-        "interacciones": 14527
+        "alcance": 34290,
+        "impresiones": 73926,
+        "ctr": 2.5471,
+        "ctr_enlace": 2.3307,
+        "interacciones": 13650
       }
     },
     "tendencia_diaria": [
-      {
-        "fecha": "2026-09-11",
-        "alcance": 3017,
-        "impresiones": 3558,
-        "ctr_enlace": 2.136
-      },
       {
         "fecha": "2026-09-12",
         "alcance": 4428,
@@ -7596,11 +7637,11 @@
           "7d": null,
           "30d": null,
           "90d": {
-            "alcance": 7449,
-            "impresiones": 8589,
-            "ctr": 4.1099,
-            "ctr_enlace": 3.7606,
-            "interacciones": 4077
+            "alcance": 6909,
+            "impresiones": 7853,
+            "ctr": 4.2149,
+            "ctr_enlace": 3.8457,
+            "interacciones": 3745
           }
         }
       },
@@ -7616,11 +7657,11 @@
           "7d": null,
           "30d": null,
           "90d": {
-            "alcance": 2946,
-            "impresiones": 3566,
-            "ctr": 2.4117,
-            "ctr_enlace": 2.0752,
-            "interacciones": 732
+            "alcance": 674,
+            "impresiones": 744,
+            "ctr": 2.8226,
+            "ctr_enlace": 2.5538,
+            "interacciones": 187
           }
         }
       },
@@ -7748,13 +7789,13 @@
             "posicion": 1
           },
           {
-            "id": "a_d015a779617a695b",
-            "valor": 7449,
+            "id": "a_5859850f9ce42f59",
+            "valor": 6943,
             "posicion": 2
           },
           {
-            "id": "a_5859850f9ce42f59",
-            "valor": 6943,
+            "id": "a_d015a779617a695b",
+            "valor": 6909,
             "posicion": 3
           },
           {
@@ -7783,13 +7824,13 @@
             "posicion": 8
           },
           {
-            "id": "a_fb7a45d82aee0726",
-            "valor": 2946,
+            "id": "a_fcf65bf2fb26051b",
+            "valor": 2769,
             "posicion": 9
           },
           {
-            "id": "a_fcf65bf2fb26051b",
-            "valor": 2769,
+            "id": "a_cd1b61afe1ebbaf4",
+            "valor": 1684,
             "posicion": 10
           }
         ],
@@ -7816,7 +7857,7 @@
               },
               {
                 "id": "a_d015a779617a695b",
-                "valor": 3.7606,
+                "valor": 3.8457,
                 "posicion": 2
               },
               {
@@ -7836,7 +7877,7 @@
               },
               {
                 "id": "a_fb7a45d82aee0726",
-                "valor": 2.0752,
+                "valor": 2.5538,
                 "posicion": 6
               },
               {
@@ -7870,67 +7911,61 @@
               {
                 "id": "a_d015a779617a695b",
                 "posicion": 1,
-                "total": 11,
+                "total": 10,
                 "clasificacion": "alto"
               },
               {
                 "id": "a_085413b5982b12ae",
                 "posicion": 2,
-                "total": 11,
+                "total": 10,
                 "clasificacion": "alto"
               },
               {
                 "id": "a_fe013c44df2f07a6",
                 "posicion": 3,
-                "total": 11,
-                "clasificacion": "alto"
-              },
-              {
-                "id": "a_fb7a45d82aee0726",
-                "posicion": 4,
-                "total": 11,
+                "total": 10,
                 "clasificacion": "alto"
               },
               {
                 "id": "a_4a81e31d613bb3ad",
-                "posicion": 5,
-                "total": 11,
-                "clasificacion": "medio"
+                "posicion": 4,
+                "total": 10,
+                "clasificacion": "alto"
               },
               {
                 "id": "a_3d53d85cfc95e577",
-                "posicion": 6,
-                "total": 11,
+                "posicion": 5,
+                "total": 10,
                 "clasificacion": "medio"
               },
               {
                 "id": "a_5859850f9ce42f59",
-                "posicion": 7,
-                "total": 11,
+                "posicion": 6,
+                "total": 10,
                 "clasificacion": "medio"
               },
               {
                 "id": "a_cd1b61afe1ebbaf4",
-                "posicion": 8,
-                "total": 11,
+                "posicion": 7,
+                "total": 10,
                 "clasificacion": "medio"
               },
               {
                 "id": "a_fcf65bf2fb26051b",
-                "posicion": 9,
-                "total": 11,
+                "posicion": 8,
+                "total": 10,
                 "clasificacion": "bajo"
               },
               {
                 "id": "a_e488c2e0b8b4f36e",
-                "posicion": 10,
-                "total": 11,
+                "posicion": 9,
+                "total": 10,
                 "clasificacion": "bajo"
               },
               {
                 "id": "a_78325a4dc91f11f0",
-                "posicion": 11,
-                "total": 11,
+                "posicion": 10,
+                "total": 10,
                 "clasificacion": "bajo"
               }
             ]
@@ -7951,9 +7986,9 @@
           "grupo_objetivo": "Tráfico",
           "formato": "reel",
           "n": 6,
-          "mediana_ctr": 2.7187,
+          "mediana_ctr": 2.8229,
           "mediana_ctr_enlace": 2.597,
-          "mediana_alcance": 6776.5
+          "mediana_alcance": 6759.5
         },
         {
           "grupo_objetivo": "Tráfico",

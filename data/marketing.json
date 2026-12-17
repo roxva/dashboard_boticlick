@@ -1,14 +1,35 @@
 {
   "version": 1,
-  "generado": "2026-12-16T20:17:31Z",
+  "generado": "2026-12-17T17:14:22Z",
   "fuente": "Meta Marketing API e Instagram Graph API",
   "organico": {
     "cuenta": {
       "usuario": "boticlick.cl",
-      "seguidores": 1214
+      "seguidores": 1216
     },
     "ventana_dias": 90,
     "publicaciones": [
+      {
+        "id": "p_401dd0ef09b2d72b",
+        "fecha": "2026-12-16",
+        "formato": "imagen",
+        "caption": "¿Te atreverías a mandársela? 👀\n\nY si te pregunta quién más va, dile…\nA la Guinda va todo #Romeral, pero a Boticlick podemos ir los dos solos. 😳🔥",
+        "permalink": "https://www.instagram.com/p/DhBpGgGTjjh/",
+        "imagen": "media/p_401dd0ef09b2d72b.webp",
+        "alcance": 185,
+        "visualizaciones": 389,
+        "me_gusta": 9,
+        "comentarios": 0,
+        "compartidos": 2,
+        "guardados": 0,
+        "interacciones": 15,
+        "tasa_interaccion": 0.0811,
+        "tematicas": [],
+        "tipos_hook": [
+          "pregunta",
+          "intriga"
+        ]
+      },
       {
         "id": "p_ec2ae82e8e0c1ff2",
         "fecha": "2026-12-14",
@@ -16,14 +37,14 @@
         "caption": "Puede caer hoy, puede caer mañana. Y tú comprando en otro lado 👀\n\nLa boleta N° 60.000 de Boticlick sale GRATIS 🧾\nNo hay que inscribirse ni hacer nada raro: compra lo de siempre y mira tu número.\n\n¿Te imaginas que le toque al que iba justo antes que tú? 😬\n\n⏳ Puede salir en cualquier momento… vamos contando en historias\n\n🔥 Etiqueta al que se moriría si gana otro\n🔥 Compártelo para que nadie diga “no sabía”\n\n📌 Premio hasta $50.000 · Solo +18 \n📍 Av. Brasil 532, Romeral\n\n#Boticlick #Romeral  #Chile",
         "permalink": "https://www.instagram.com/reel/Dg8uTKaxX0R/",
         "imagen": "media/p_ec2ae82e8e0c1ff2.webp",
-        "alcance": 204,
-        "visualizaciones": 311,
+        "alcance": 207,
+        "visualizaciones": 314,
         "me_gusta": 8,
         "comentarios": 0,
         "compartidos": 4,
         "guardados": 0,
         "interacciones": 18,
-        "tasa_interaccion": 0.0882,
+        "tasa_interaccion": 0.087,
         "tematicas": [
           "sorteo"
         ],
@@ -38,14 +59,14 @@
         "caption": "Todos tenemos un amigo que necesita leer esto. 😂\n\nMándaselo al tiro, a ver qué dice.\n\nAhí te la dejamos, no más. 👀\n\n📊Dato referencial: piscola con 50 ml de pisco de 35° y Coca Zero vs. una barra de proteína de 45 g.\n\n👉🏼El carrete parte en Boticlick 🔥🍻\n\n#Boticlick #Romeral #Piscola #Chile",
         "permalink": "https://www.instagram.com/p/Dgxrn4Nxnvk/",
         "imagen": "media/p_d7c28dd36eb12304.webp",
-        "alcance": 108,
-        "visualizaciones": 218,
+        "alcance": 110,
+        "visualizaciones": 221,
         "me_gusta": 3,
         "comentarios": 0,
         "compartidos": 1,
         "guardados": 0,
         "interacciones": 7,
-        "tasa_interaccion": 0.0648,
+        "tasa_interaccion": 0.0636,
         "tematicas": [
           "destilados",
           "cocteleria",
@@ -60,14 +81,14 @@
         "caption": "¡En este amigo secreto todos pueden participar! 🎁❤️\n\nEste 24 de diciembre sortearemos 4 cajas navideñas de alimentos entre nuestros vecinos de Romeral.\n\nSolo tienes que pasar por Boticlick y dejar tu cupón. Es completamente gratis y no necesitas comprar nada.\n\nComparte este video con tus amigos, vecinos y familiares. 🎄\n\n👉🏼Av. Brasil 532, #Romeral",
         "permalink": "https://www.instagram.com/reel/DgsZkqXTEAt/",
         "imagen": "media/p_40f46aa43515b485.webp",
-        "alcance": 284,
-        "visualizaciones": 372,
+        "alcance": 285,
+        "visualizaciones": 373,
         "me_gusta": 6,
         "comentarios": 1,
         "compartidos": 2,
         "guardados": 0,
         "interacciones": 13,
-        "tasa_interaccion": 0.0458,
+        "tasa_interaccion": 0.0456,
         "tematicas": [],
         "tipos_hook": []
       },
@@ -78,14 +99,14 @@
         "caption": "TENEMOS CUATRO AMIGOS SECRETOS Y AÚN NO SABEMOS SUS NOMBRES. 🎁\n\nEn nuestra primera Navidad en Romeral, quisimos celebrar de una manera especial y devolver un poquito de todo el cariño que hemos recibido desde que abrimos nuestras puertas.\n\nPor eso, esta Navidad regalaremos 4 cajas navideñas. \nSí, leíste bien 🙌🏽🎄🎅\n\nSolo tienes que venir a Boticlick y rellenar tu cupón. Participar es completamente gratis y no necesitas comprar nada.\n\n📅 El 24 de diciembre sortearemos las cuatro cajas y conoceremos a nuestros amigos secretos.\n\nY aunque sea un amigo secreto, queremos que todos se enteren. Comparte esta sorpresa con tus amigos, vecinos y familiares. ❤️\n\nCon mucho cariño,\nEquipo Boticlick. 🎄\n\nAv.Brasil 532, Romeral",
         "permalink": "https://www.instagram.com/p/DgqRilNz1V0/",
         "imagen": "media/p_b8284280c6898662.webp",
-        "alcance": 257,
-        "visualizaciones": 525,
+        "alcance": 258,
+        "visualizaciones": 527,
         "me_gusta": 12,
         "comentarios": 0,
         "compartidos": 3,
         "guardados": 0,
         "interacciones": 20,
-        "tasa_interaccion": 0.0778,
+        "tasa_interaccion": 0.0775,
         "tematicas": [
           "ocasion_evento"
         ],
@@ -99,7 +120,7 @@
         "permalink": "https://www.instagram.com/reel/DgkSm12zMrn/",
         "imagen": "media/p_dc664c91684d91dd.webp",
         "alcance": 1623,
-        "visualizaciones": 2263,
+        "visualizaciones": 2264,
         "me_gusta": 46,
         "comentarios": 1,
         "compartidos": 20,
@@ -118,14 +139,14 @@
         "caption": "Ustedes hicieron este #Wrapped. ❤️👀\n\nMenos de seis meses y ya tenemos mucho que contar.\n\nGracias por hacernos parte de sus mejores panoramas. Y ojo, que recién estamos comenzando. 🍻🔥\n\n¡El carrete parte en #Boticlick!\n\n📍 Av. Brasil 532, #Romeral.",
         "permalink": "https://www.instagram.com/p/DgiYGEpGKWu/",
         "imagen": "media/p_5810b8465f931c24.webp",
-        "alcance": 189,
-        "visualizaciones": 613,
+        "alcance": 190,
+        "visualizaciones": 614,
         "me_gusta": 9,
         "comentarios": 2,
         "compartidos": 1,
         "guardados": 1,
         "interacciones": 17,
-        "tasa_interaccion": 0.0899,
+        "tasa_interaccion": 0.0895,
         "tematicas": [
           "ocasion_evento",
           "novedad"
@@ -267,14 +288,14 @@
         "caption": "UNA MENTIRA MUY NUESTRA. 😂🖤\n\nHace tiempo que veníamos con esta idea dando vueltas y hoy por fin se hizo realidad.\n\n¡Llegaron nuestras primeras bolsas reutilizables! 🙌\n\nY no podíamos partir con otra frase que no fuera esta:\n\n“LA ÚLTIMA Y NOS VAMOS.” 🍻\n\nUna frase que más de alguno ha dicho… y pocos han cumplido. 😂\n\nEsta es nuestra primera edición, pero no será la última. Queremos seguir creando nuevas frases, con ese humor tan nuestro, para que cada bolsa tenga su propia historia.\n\nPorque en Boticlick queremos dejar más historias que residuos. ♻️\n\nBOTICLICK BAGS · EDICIÓN Nº 01\n\n🕖 ¡DESDE HOY A LAS 19:00 HRS DISPONIBLES EN BOTICLICK!\n\nLa primera de muchas. 🔥\n\n#Boticlick #Romeral #MásQueUnaBotillería",
         "permalink": "https://www.instagram.com/p/DfshfQwTLLN/",
         "imagen": "media/p_aceb1f08095f8431.webp",
-        "alcance": 188,
-        "visualizaciones": 380,
+        "alcance": 189,
+        "visualizaciones": 381,
         "me_gusta": 9,
         "comentarios": 0,
         "compartidos": 1,
         "guardados": 1,
         "interacciones": 13,
-        "tasa_interaccion": 0.0691,
+        "tasa_interaccion": 0.0688,
         "tematicas": [
           "novedad"
         ],
@@ -432,14 +453,14 @@
         "caption": "MIENTRAS TÚ SIGUES PASANDO DE LARGO, OTROS YA ESTÁN VIVIENDO LA EXPERIENCIA. 👀💀\n\nBuenas promos, tus productos favoritos, buena onda y una energía que hace diferente cada visita.\n\nPorque aquí no se trata solo de comprar. Se trata de vivir una experiencia diferente, donde hasta una visita rápida puede terminar en una historia que contar. \n\nÉl 🐕ya se atrevió a entrar… ¿y tú, vas a seguir mirando desde afuera? 👀👻\n\n📍 Av. Brasil 532, Romeral",
         "permalink": "https://www.instagram.com/reel/DeXGwrGzHas/",
         "imagen": "media/p_eab49ed1b4e413d0.webp",
-        "alcance": 823966,
-        "visualizaciones": 955857,
-        "me_gusta": 98459,
+        "alcance": 824373,
+        "visualizaciones": 956339,
+        "me_gusta": 98513,
         "comentarios": 1169,
-        "compartidos": 26678,
-        "guardados": 4090,
-        "interacciones": 133438,
-        "tasa_interaccion": 0.1619,
+        "compartidos": 26698,
+        "guardados": 4091,
+        "interacciones": 133517,
+        "tasa_interaccion": 0.162,
         "tematicas": [
           "promocion"
         ],
@@ -477,7 +498,7 @@
         "permalink": "https://www.instagram.com/reel/DeAIOcEzr04/",
         "imagen": "media/p_de6ef325f50ae93b.webp",
         "alcance": 1392,
-        "visualizaciones": 1887,
+        "visualizaciones": 1888,
         "me_gusta": 22,
         "comentarios": 5,
         "compartidos": 3,
@@ -584,7 +605,7 @@
       },
       {
         "tipo_contenido": "IMAGE/FEED",
-        "publicaciones": 5,
+        "publicaciones": 6,
         "metricas_sin_dato": []
       },
       {
@@ -597,7 +618,7 @@
       "alcance": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 823966,
+          "valor": 824373,
           "posicion": 1
         },
         {
@@ -649,7 +670,7 @@
       "visualizaciones": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 955857,
+          "valor": 956339,
           "posicion": 1
         },
         {
@@ -664,7 +685,7 @@
         },
         {
           "id": "p_dc664c91684d91dd",
-          "valor": 2263,
+          "valor": 2264,
           "posicion": 4
         },
         {
@@ -674,7 +695,7 @@
         },
         {
           "id": "p_de6ef325f50ae93b",
-          "valor": 1887,
+          "valor": 1888,
           "posicion": 6
         },
         {
@@ -701,7 +722,7 @@
       "tasa_interaccion": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 0.1619,
+          "valor": 0.162,
           "posicion": 1
         },
         {
@@ -711,17 +732,17 @@
         },
         {
           "id": "p_5810b8465f931c24",
-          "valor": 0.0899,
+          "valor": 0.0895,
           "posicion": 3
-        },
-        {
-          "id": "p_ec2ae82e8e0c1ff2",
-          "valor": 0.0882,
-          "posicion": 4
         },
         {
           "id": "p_78e05bcdddfe312d",
           "valor": 0.0879,
+          "posicion": 4
+        },
+        {
+          "id": "p_ec2ae82e8e0c1ff2",
+          "valor": 0.087,
           "posicion": 5
         },
         {
@@ -730,30 +751,30 @@
           "posicion": 6
         },
         {
-          "id": "p_b8284280c6898662",
-          "valor": 0.0778,
+          "id": "p_401dd0ef09b2d72b",
+          "valor": 0.0811,
           "posicion": 7
+        },
+        {
+          "id": "p_b8284280c6898662",
+          "valor": 0.0775,
+          "posicion": 8
         },
         {
           "id": "p_ade0eb0b07d994d0",
           "valor": 0.0718,
-          "posicion": 8
+          "posicion": 9
         },
         {
           "id": "p_48d459ed3a747162",
           "valor": 0.0692,
-          "posicion": 9
-        },
-        {
-          "id": "p_aceb1f08095f8431",
-          "valor": 0.0691,
           "posicion": 10
         }
       ],
       "compartidos": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 26678,
+          "valor": 26698,
           "posicion": 1
         },
         {
@@ -797,7 +818,7 @@
           "posicion": 9
         },
         {
-          "id": "p_40f46aa43515b485",
+          "id": "p_401dd0ef09b2d72b",
           "valor": 2,
           "posicion": 10
         }
@@ -805,7 +826,7 @@
       "guardados": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 4090,
+          "valor": 4091,
           "posicion": 1
         },
         {
@@ -869,18 +890,18 @@
           },
           {
             "grupo": "imagen",
-            "n": 5,
-            "mediana_alcance": 196,
-            "mediana_visualizaciones": 418,
-            "mediana_tasa_interaccion": 0.0691,
-            "mediana_compartidos": 1,
-            "mediana_guardados": 0
+            "n": 6,
+            "mediana_alcance": 192.5,
+            "mediana_visualizaciones": 403.5,
+            "mediana_tasa_interaccion": 0.0732,
+            "mediana_compartidos": 1.0,
+            "mediana_guardados": 0.0
           },
           {
             "grupo": "carrusel",
             "n": 4,
-            "mediana_alcance": 185.0,
-            "mediana_visualizaciones": 531.0,
+            "mediana_alcance": 185.5,
+            "mediana_visualizaciones": 531.5,
             "mediana_tasa_interaccion": 0.0771,
             "mediana_compartidos": 1.0,
             "mediana_guardados": 0.0
@@ -899,18 +920,18 @@
           {
             "grupo": "martes",
             "n": 5,
-            "mediana_alcance": 284,
+            "mediana_alcance": 285,
             "mediana_visualizaciones": 387,
-            "mediana_tasa_interaccion": 0.0458,
+            "mediana_tasa_interaccion": 0.0456,
             "mediana_compartidos": 1,
             "mediana_guardados": 0
           },
           {
             "grupo": "lunes",
             "n": 3,
-            "mediana_alcance": 257,
-            "mediana_visualizaciones": 525,
-            "mediana_tasa_interaccion": 0.0778,
+            "mediana_alcance": 258,
+            "mediana_visualizaciones": 527,
+            "mediana_tasa_interaccion": 0.0775,
             "mediana_compartidos": 3,
             "mediana_guardados": 0
           },
@@ -919,7 +940,7 @@
             "n": 3,
             "mediana_alcance": 334,
             "mediana_visualizaciones": 822,
-            "mediana_tasa_interaccion": 0.0648,
+            "mediana_tasa_interaccion": 0.0636,
             "mediana_compartidos": 1,
             "mediana_guardados": 0
           },
@@ -927,7 +948,7 @@
             "grupo": "sábado",
             "n": 2,
             "mediana_alcance": 909.5,
-            "mediana_visualizaciones": 1340.5,
+            "mediana_visualizaciones": 1341.0,
             "mediana_tasa_interaccion": 0.0699,
             "mediana_compartidos": 10.0,
             "mediana_guardados": 2.0
@@ -935,40 +956,49 @@
           {
             "grupo": "domingo",
             "n": 2,
-            "mediana_alcance": 412256.0,
-            "mediana_visualizaciones": 478387.0,
+            "mediana_alcance": 412459.5,
+            "mediana_visualizaciones": 478628.0,
             "mediana_tasa_interaccion": 0.1249,
-            "mediana_compartidos": 13345.5,
-            "mediana_guardados": 2046.5
+            "mediana_compartidos": 13355.5,
+            "mediana_guardados": 2047.0
+          },
+          {
+            "grupo": "miércoles",
+            "n": 1,
+            "mediana_alcance": 185,
+            "mediana_visualizaciones": 389,
+            "mediana_tasa_interaccion": 0.0811,
+            "mediana_compartidos": 2,
+            "mediana_guardados": 0
           }
         ],
         "franja_horaria": [
           {
             "grupo": "tarde (12-19h)",
             "n": 22,
-            "mediana_alcance": 309.0,
-            "mediana_visualizaciones": 654.5,
-            "mediana_tasa_interaccion": 0.0613,
+            "mediana_alcance": 309.5,
+            "mediana_visualizaciones": 655.0,
+            "mediana_tasa_interaccion": 0.0607,
             "mediana_compartidos": 1.0,
             "mediana_guardados": 0.0
+          },
+          {
+            "grupo": "noche (19-6h)",
+            "n": 3,
+            "mediana_alcance": 207,
+            "mediana_visualizaciones": 389,
+            "mediana_tasa_interaccion": 0.0811,
+            "mediana_compartidos": 2,
+            "mediana_guardados": 0
           },
           {
             "grupo": "mañana (6-12h)",
             "n": 3,
             "mediana_alcance": 1623,
-            "mediana_visualizaciones": 2263,
+            "mediana_visualizaciones": 2264,
             "mediana_tasa_interaccion": 0.0481,
             "mediana_compartidos": 20,
             "mediana_guardados": 4
-          },
-          {
-            "grupo": "noche (19-6h)",
-            "n": 2,
-            "mediana_alcance": 710.0,
-            "mediana_visualizaciones": 1041.5,
-            "mediana_tasa_interaccion": 0.0565,
-            "mediana_compartidos": 2.5,
-            "mediana_guardados": 0.5
           }
         ],
         "tematica": [
@@ -983,19 +1013,19 @@
           },
           {
             "grupo": "sin_tema_detectado",
-            "n": 7,
-            "mediana_alcance": 284,
-            "mediana_visualizaciones": 421,
-            "mediana_tasa_interaccion": 0.0659,
-            "mediana_compartidos": 1,
-            "mediana_guardados": 0
+            "n": 8,
+            "mediana_alcance": 234.5,
+            "mediana_visualizaciones": 405.0,
+            "mediana_tasa_interaccion": 0.0672,
+            "mediana_compartidos": 1.0,
+            "mediana_guardados": 0.0
           },
           {
             "grupo": "novedad",
             "n": 5,
             "mediana_alcance": 546,
             "mediana_visualizaciones": 917,
-            "mediana_tasa_interaccion": 0.0691,
+            "mediana_tasa_interaccion": 0.0688,
             "mediana_compartidos": 1,
             "mediana_guardados": 1
           },
@@ -1020,18 +1050,18 @@
           {
             "grupo": "destilados",
             "n": 2,
-            "mediana_alcance": 1977.0,
-            "mediana_visualizaciones": 2310.0,
-            "mediana_tasa_interaccion": 0.067,
+            "mediana_alcance": 1978.0,
+            "mediana_visualizaciones": 2311.5,
+            "mediana_tasa_interaccion": 0.0664,
             "mediana_compartidos": 71.0,
             "mediana_guardados": 4.5
           },
           {
             "grupo": "cocteleria",
             "n": 1,
-            "mediana_alcance": 108,
-            "mediana_visualizaciones": 218,
-            "mediana_tasa_interaccion": 0.0648,
+            "mediana_alcance": 110,
+            "mediana_visualizaciones": 221,
+            "mediana_tasa_interaccion": 0.0636,
             "mediana_compartidos": 1,
             "mediana_guardados": 0
           },
@@ -1057,30 +1087,30 @@
         "tipo_hook": [
           {
             "grupo": "intriga",
-            "n": 12,
-            "mediana_alcance": 676.0,
-            "mediana_visualizaciones": 1010.0,
-            "mediana_tasa_interaccion": 0.0602,
-            "mediana_compartidos": 1.0,
-            "mediana_guardados": 1.0
+            "n": 13,
+            "mediana_alcance": 546,
+            "mediana_visualizaciones": 917,
+            "mediana_tasa_interaccion": 0.0659,
+            "mediana_compartidos": 1,
+            "mediana_guardados": 1
           },
           {
             "grupo": "otro",
             "n": 12,
-            "mediana_alcance": 270.5,
-            "mediana_visualizaciones": 487.0,
-            "mediana_tasa_interaccion": 0.0613,
+            "mediana_alcance": 271.5,
+            "mediana_visualizaciones": 488.0,
+            "mediana_tasa_interaccion": 0.0607,
             "mediana_compartidos": 2.0,
             "mediana_guardados": 0.0
           },
           {
             "grupo": "pregunta",
-            "n": 2,
-            "mediana_alcance": 2065.0,
-            "mediana_visualizaciones": 2411.5,
-            "mediana_tasa_interaccion": 0.0539,
-            "mediana_compartidos": 71.0,
-            "mediana_guardados": 4.5
+            "n": 3,
+            "mediana_alcance": 284,
+            "mediana_visualizaciones": 421,
+            "mediana_tasa_interaccion": 0.0692,
+            "mediana_compartidos": 2,
+            "mediana_guardados": 0
           },
           {
             "grupo": "emoji_inicial",
@@ -1095,19 +1125,19 @@
         "largo_caption": [
           {
             "grupo": "medio (100-300)",
-            "n": 14,
-            "mediana_alcance": 309.0,
-            "mediana_visualizaciones": 654.5,
-            "mediana_tasa_interaccion": 0.0613,
-            "mediana_compartidos": 1.0,
-            "mediana_guardados": 0.0
+            "n": 15,
+            "mediana_alcance": 284,
+            "mediana_visualizaciones": 614,
+            "mediana_tasa_interaccion": 0.0636,
+            "mediana_compartidos": 1,
+            "mediana_guardados": 0
           },
           {
             "grupo": "largo (>300)",
             "n": 11,
             "mediana_alcance": 546,
             "mediana_visualizaciones": 917,
-            "mediana_tasa_interaccion": 0.0691,
+            "mediana_tasa_interaccion": 0.0688,
             "mediana_compartidos": 2,
             "mediana_guardados": 1
           },
@@ -1115,7 +1145,7 @@
             "grupo": "corto (<100)",
             "n": 2,
             "mediana_alcance": 1535.5,
-            "mediana_visualizaciones": 2155.5,
+            "mediana_visualizaciones": 2156.0,
             "mediana_tasa_interaccion": 0.0389,
             "mediana_compartidos": 11.0,
             "mediana_guardados": 3.0
@@ -1125,7 +1155,7 @@
       "afirmaciones": [
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, el formato «reel» tiene mayor mediana de alcance (1.188, n=18) que «carrusel» (185, n=4)."
+          "texto": "En la muestra, el formato «reel» tiene mayor mediana de alcance (1.188, n=18) que «carrusel» (186, n=4)."
         },
         {
           "tipo": "hipotesis",
@@ -1141,7 +1171,7 @@
         },
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, la temática «destilados» tiene mayor mediana de alcance (1.977, n=2) que «sin_tema_detectado» (284, n=7)."
+          "texto": "En la muestra, la temática «destilados» tiene mayor mediana de alcance (1.978, n=2) que «sin_tema_detectado» (234, n=8)."
         },
         {
           "tipo": "hipotesis",
@@ -1149,15 +1179,15 @@
         },
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, el tipo de hook «otro» tiene mayor mediana de tasa de interacción (6.1%, n=12) que «emoji_inicial» (3.6%, n=2)."
+          "texto": "En la muestra, el tipo de hook «pregunta» tiene mayor mediana de tasa de interacción (6.9%, n=3) que «emoji_inicial» (3.6%, n=2)."
         },
         {
           "tipo": "hipotesis",
-          "texto": "Podría convenir priorizar el tipo de hook «otro» para tasa de interacción — muestra pequeña, validar con más publicaciones."
+          "texto": "Podría convenir priorizar el tipo de hook «pregunta» para tasa de interacción — muestra pequeña, validar con más publicaciones."
         },
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, la franja horaria «mañana (6-12h)» tiene mayor mediana de alcance (1.623, n=3) que «tarde (12-19h)» (309, n=22)."
+          "texto": "En la muestra, la franja horaria «mañana (6-12h)» tiene mayor mediana de alcance (1.623, n=3) que «noche (19-6h)» (207, n=3)."
         },
         {
           "tipo": "hipotesis",
@@ -1190,7 +1220,7 @@
       "limitaciones": [
         "No se analizó visualmente el contenido de los videos ni de las imágenes: solo metadatos, portadas y captions.",
         "Las métricas por publicación son acumuladas desde su publicación: las más recientes tienen menos tiempo de exposición.",
-        "Muestra de 27 publicaciones; las diferencias entre grupos pequeños pueden ser azar."
+        "Muestra de 28 publicaciones; las diferencias entre grupos pequeños pueden ser azar."
       ]
     },
     "seguidores_diarios": [
@@ -7304,13 +7334,21 @@
         "perdidos": 1,
         "neto": 2,
         "total_estimado": 1213,
-        "estado": "provisional"
+        "estado": "completo"
       },
       {
         "fecha": "2026-12-15",
         "ganados": 2,
         "perdidos": 2,
         "neto": 0,
+        "total_estimado": 1215,
+        "estado": "provisional"
+      },
+      {
+        "fecha": "2026-12-16",
+        "ganados": 1,
+        "perdidos": 0,
+        "neto": 1,
         "total_estimado": 1215,
         "estado": "provisional"
       }

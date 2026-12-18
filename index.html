@@ -2408,7 +2408,7 @@ function markNameless(r){
   if (!isGenericProductName(n) && !short) return r;
   r.nombreCaja = n;
   r.sinNombre = true;
-  r.producto = (n || 'Producto') + ' · SKU ' + r.sku + ' (sin nombre en caja)';
+  r.producto = 'SKU ' + r.sku + (n ? ' · llega como «' + n + '»' : '') + ' (sin nombre en caja)';
   return r;
 }
 // Las ventas también llegan con el nombre roto: se les pone el mismo nombre que en Stock.
@@ -6072,7 +6072,7 @@ function renderNamelessAlert(){
   const cap = list.reduce((a,s) => a + (s.costo||0)*Math.max(0, s.stock||0), 0);
   el.hidden = false;
   el.innerHTML = '<h3>Productos sin nombre ni categoría en la caja (' + list.length + ')</h3>' +
-    '<p class="card-sub">La caja los exporta solo con marca o formato ("200 cc", "Buzz Ballz 0"). En el panel aparecen como «… · SKU … (sin nombre en caja)». ' +
+    '<p class="card-sub">La caja los exporta solo con marca o formato ("200 cc", "Buzz Ballz 0"). En el panel aparecen como «SKU … · llega como «…» (sin nombre en caja)». ' +
     'Corrígelos en el sistema de caja: asigna categoría y nombre. Inventario a costo en estos productos: <b>' + fmtCLP(cap) + '</b>.</p>' +
     '<p class="card-sub">Mientras tanto puedes nombrarlos tú: crea en el Google Sheet una pestaña <b>Nombres</b> con las columnas <b>Código de barras | Nombre | Categoría</b>. El panel la lee sola al abrirse.</p>' +
     '<div class="salud-scroll"><table class="salud-table"><thead><tr><th>Como llega hoy</th><th>Nombre en el panel</th><th>SKU</th><th class="r">Stock</th><th class="r">Costo</th><th class="r">Precio</th></tr></thead><tbody>' +

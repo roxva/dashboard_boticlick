@@ -1227,7 +1227,7 @@ small{font-size:max(12px,.85em);}
       <div class="aux-stat"><div class="v-row"><span class="v" id="auxTicket">$0</span><span class="delta-badge" id="auxTicketDelta"></span></div><div class="l">Ticket prom.</div></div>
       <div class="aux-stat"><div class="v-row"><span class="v" id="auxUnidades">0</span><span class="delta-badge" id="auxUnidadesDelta"></span></div><div class="l">Unidades</div></div>
       <div class="aux-stat"><div class="v-row"><span class="v" id="auxMargen">$0</span><span class="delta-badge" id="auxMargenDelta"></span></div><div class="l" id="auxMargenLabel">Margen</div></div>
-      <div class="aux-stat" title="Cuánto margen bruto deja en promedio cada boleta. Divide tu meta de margen adicional por este número para saber cuántas boletas más necesitas."><div class="v-row"><span class="v" id="auxMargenBoleta">$0</span><span class="delta-badge" id="auxMargenBoletaDelta"></span></div><div class="l">Margen/boleta</div></div>
+      <div class="aux-stat" title="Cuánto margen bruto (sin IVA) deja en promedio cada boleta. Divide tu meta de margen adicional por este número para saber cuántas boletas más necesitas."><div class="v-row"><span class="v" id="auxMargenBoleta">$0</span><span class="delta-badge" id="auxMargenBoletaDelta"></span></div><div class="l">Margen/boleta s/IVA</div></div>
       <div class="aux-stat" title="Capital total inmovilizado en inventario (stock × costo unitario). Si sube más rápido que las ventas, estás comprando más de lo que vendes."><div class="v-row"><span class="v" id="auxInventario">$0</span></div><div class="l" id="auxInventarioLabel">Inventario</div></div>
     </div>
   </div>
@@ -1684,9 +1684,9 @@ small{font-size:max(12px,.85em);}
             <th>Stock</th>
             <th>Precio unit.</th>
             <th>Costo unit.</th>
-            <th>Venta</th>
-            <th>Costo</th>
-            <th>Margen</th>
+            <th title="Con IVA">Venta (c/IVA)</th>
+            <th title="Con IVA">Costo (c/IVA)</th>
+            <th title="Venta − costo, con IVA. El % es igual con o sin IVA.">Margen (c/IVA)</th>
             <th title="vs período anterior equivalente">Var. %</th>
           </tr>
         </thead>
@@ -1714,7 +1714,7 @@ small{font-size:max(12px,.85em);}
         <div id="stockKpiBar" style="display:flex;gap:20px;flex-wrap:wrap;margin-top:14px;padding:12px 16px;background:var(--surface-2);border-radius:8px;border:1px solid var(--border);">
           <div>
             <div style="font-family:var(--font-mono);font-size:18px;font-weight:700;" id="kpiCapitalTotal">—</div>
-            <div style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:2px;">Capital en inventario</div>
+            <div style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:2px;">Capital en inventario (s/IVA)</div>
           </div>
           <div style="border-left:1px solid var(--border);padding-left:20px;">
             <div style="font-family:var(--font-mono);font-size:18px;font-weight:700;" id="kpiCapitalSinMovimiento">—</div>
@@ -1722,7 +1722,11 @@ small{font-size:max(12px,.85em);}
           </div>
           <div style="border-left:1px solid var(--border);padding-left:20px;">
             <div style="font-family:var(--font-mono);font-size:18px;font-weight:700;" id="kpiRotacion">—</div>
-            <div style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:2px;">Rotación mensual</div>
+            <div style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:2px;">Rotación (30 días, a costo)</div>
+          </div>
+          <div style="border-left:1px solid var(--border);padding-left:20px;" title="Margen bruto de 30 días por cada $1 invertido en inventario (ambos sin IVA). Sube si vendes más con el mismo stock o si bajas el stock parado.">
+            <div style="font-family:var(--font-mono);font-size:18px;font-weight:700;" id="kpiGmroi">—</div>
+            <div style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:2px;">Margen por $1 de inventario (30 d)</div>
           </div>
           <div style="border-left:1px solid var(--border);padding-left:20px;">
             <div style="font-family:var(--font-mono);font-size:18px;font-weight:700;" id="kpiCoberturaDias">—</div>
@@ -1893,6 +1897,7 @@ small{font-size:max(12px,.85em);}
   <section id="seccion-salud">
     <div class="salud-head"><h2>Salud del inventario</h2><p id="saludMeta"></p></div>
     <div class="sk-grid" id="saludKpis"></div>
+    <div class="card" id="saludSinNombre" hidden style="margin-bottom:16px;border-left:4px solid #d97706"></div>
     <div class="card" style="margin-bottom:16px">
       <h3>Clasificación ABC / XYZ</h3>
       <p class="card-sub">ABC = cuánto margen aporta. XYZ = qué tan pareja es su venta semanal. Cada casilla trae la política de compra recomendada.</p>
@@ -1915,8 +1920,8 @@ small{font-size:max(12px,.85em);}
           <label><input type="checkbox" id="killRound" checked> Redondear a $…90</label>
         </div>
         <div class="kill-summary" id="killSummary"></div>
-        <div class="salud-scroll"><table class="salud-table kill-table"><thead><tr><th>Producto</th><th class="r">Stock</th><th class="r">Costo</th><th class="r">Precio hoy</th><th class="r">Margen hoy</th><th class="r">Precio sugerido</th><th class="r">Margen nuevo</th><th class="r">Margen que se pierde</th><th class="r">Caja que recuperas</th><th>Últ. venta</th></tr></thead><tbody id="saludKill"></tbody></table></div>
-        <p class="card-sub" style="margin:8px 0 0">Margen que se pierde = (precio hoy − precio sugerido) × stock. Caja que recuperas = precio sugerido × stock, si se vende todo. Precios y costos con IVA, desde la hoja Stock.</p>
+        <div class="salud-scroll"><table class="salud-table kill-table"><thead><tr><th>Producto</th><th class="r">Stock</th><th class="r">Costo</th><th class="r">Precio hoy</th><th class="r">Margen hoy</th><th class="r">Precio sugerido</th><th class="r">Margen nuevo</th><th class="r">Capital que liberas (s/IVA)</th><th class="r">Caja si se vende todo (s/IVA)</th><th>Últ. venta</th></tr></thead><tbody id="saludKill"></tbody></table></div>
+        <p class="card-sub" style="margin:8px 0 0">Capital que liberas = costo × stock, sin IVA: es la plata que hoy está parada en la bodega. Caja = precio sugerido × stock, sin IVA, si se vende todo. Un producto que no se vende al precio actual no tiene un «margen que se pierde» al rebajarlo: lo que cuesta es tener la caja inmovilizada. Precios y costos de la hoja Stock.</p>
       </div>
     </div>
     <p class="card-sub" style="text-align:center;font-size:12px;color:var(--muted-dim);max-width:820px;margin:0 auto">Método: perfil “Inventory Demand Planning” (Everything Claude Code) adaptado a un local: ABC por margen, XYZ por variación semanal, stock de seguridad = Z × desviación diaria × √(reposición + revisión), y regla de producto lento.</p>
@@ -1983,7 +1988,7 @@ small{font-size:max(12px,.85em);}
         <div>
           <p style="font-size:12px;color:var(--muted);margin:0 0 8px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;">Top 10 por margen bruto $</p>
           <table class="products-table" id="gapMargenTable" style="min-width:200px;width:100%;">
-            <thead><tr><th style="text-align:left;">Producto</th><th>Margen $</th><th>Margen %</th></tr></thead>
+            <thead><tr><th style="text-align:left;">Producto</th><th>Margen $ s/IVA</th><th>Margen %</th></tr></thead>
             <tbody id="gapMargenBody"></tbody>
           </table>
         </div>
@@ -1996,7 +2001,7 @@ small{font-size:max(12px,.85em);}
       <div class="products-head">
         <div>
           <h3>Evolución semanal — ticket promedio y margen %</h3>
-          <p class="card-sub">Usa esta vista para saber si las acciones que tomas están moviendo la aguja. El <span style="color:var(--gold);font-weight:600;">rojo</span> es ticket promedio (eje izq.), el <span style="color:var(--sage);font-weight:600;">verde</span> es margen % (eje der.).</p>
+          <p class="card-sub">Usa esta vista para saber si las acciones que tomas están moviendo la aguja. El <span style="color:var(--gold);font-weight:600;">rojo</span> es ticket promedio (eje izq.), el <span style="color:var(--sage);font-weight:600;">verde</span> es margen % (eje der.). <b>Ojo:</b> el margen de todas las semanas se calcula con el costo <i>actual</i> de la hoja Stock, porque el panel no guarda costos pasados. Si un proveedor subió precios, las semanas anteriores se ven peor de lo que fueron; usa la curva para ver cambios de mezcla y de precio de venta, no alzas de costo.</p>
         </div>
       </div>
       <div id="evolucionChart" style="display:flex;flex-direction:column;gap:6px;padding:4px 0;"></div>
@@ -2170,6 +2175,10 @@ document.getElementById('storeName').textContent = CONFIG.storeName;
 document.getElementById('leadTimeLabel').textContent = CONFIG.leadTimeDays;
 
 /* ============== Utils ============== */
+// Ventas, precios y costos de la hoja vienen CON IVA. El IVA no es ganancia: se paga al SII
+// (débito − crédito). Los montos de margen y de caja se muestran sin IVA.
+const IVA_CL = 1.19;
+function sinIVA(x){ return (x || 0) / IVA_CL; }
 function pad(n){ return String(n).padStart(2,'0'); }
 
 function normKey(h){
@@ -2349,6 +2358,31 @@ function isGenericProductName(name){
   return /^[\d.,]+\s*(gr|kg|g|ml|lt|l|cc|uni|un|cl)?\.?$/i.test(s);
 }
 
+// Productos reales que el sistema de caja exporta SIN nombre y SIN categoría: la columna
+// "Producto completo" trae solo marca/formato ("200 cc", "Buzz Ballz 0", "645"). Tienen SKU
+// propio, costo y precio, así que no son teclas de cobro manual: se renombran para que se
+// puedan buscar y no queden fuera del margen, el inventario ni los packs. Corregirlos en la caja
+// (asignar categoría y nombre) los deja con su nombre real en la siguiente actualización.
+function markNameless(r){
+  if (!r || !r.sku || String(r.sku).startsWith('N:')) return r;
+  if (r.categoria !== 'Sin categoría' || !(r.costo > 0 || r.precio > 0 || r.stock !== 0)) return r;
+  const n = String(r.producto || '').trim();
+  const short = n.split(/\s+/).filter(Boolean).length <= 2 || /\s0$/.test(n);
+  if (!isGenericProductName(n) && !short) return r;
+  r.nombreCaja = n;
+  r.sinNombre = true;
+  r.producto = (n || 'Producto') + ' · SKU ' + r.sku + ' (sin nombre en caja)';
+  return r;
+}
+// Las ventas también llegan con el nombre roto: se les pone el mismo nombre que en Stock.
+function relabelNamelessRecords(){
+  if (!allRecords || !allRecords.length || !stockMap || !stockMap.size) return;
+  allRecords.forEach(r => {
+    const s = r.sku ? stockMap.get(r.sku) : null;
+    if (s && s.sinNombre && r.producto !== s.producto) r.producto = s.producto;
+  });
+}
+
 function buildStockMap(rawRows){
   const map = new Map();
   const byName = new Map();
@@ -2356,6 +2390,7 @@ function buildStockMap(rawRows){
     const r = mapStockRow(raw);
     // Códigos de barra con letras (ej. "Uhogcarb00001") llegan vacíos desde Google: se identifican por nombre
     if (!r.sku && r.producto && r.producto.length >= 8 && /[a-záéíóúñ]/i.test(r.producto)) r.sku = 'N:' + r.producto.toLowerCase();
+    markNameless(r);
     if (r.sku) map.set(r.sku, r);
     const nameKey = r.producto.toLowerCase();
     if (!byName.has(nameKey)) byName.set(nameKey, []);
@@ -2736,19 +2771,36 @@ function computeVelocityMap(){
   const skus = new Set();
   VELOCITY_WINDOWS.forEach(w=> unitsPerWindow[w].forEach((_,sku)=>skus.add(sku)));
   firstSaleBySku.forEach((_,sku)=>skus.add(sku));
+  /* Días en que el producto no se podía vender (sin stock en la foto del día y sin ventas ese día)
+     se descuentan del denominador: un quiebre no es falta de demanda. Solo hay fotos desde el 2-nov. */
+  const soldOn = new Set();
+  if (window.__stockOutDays) allRecords.forEach(r => { if (r.sku && r.fecha) soldOn.add(r.sku + '|' + r.fecha); });
+  const outDaysIn = (sku, fromIso, toIso) => {
+    const set = window.__stockOutDays && window.__stockOutDays.get(sku); if (!set) return 0;
+    let n = 0; set.forEach(d => { if (d >= fromIso && d <= toIso && !soldOn.has(sku + '|' + d)) n++; }); return n;
+  };
   skus.forEach(sku=>{
     const v = {};
     VELOCITY_WINDOWS.forEach(w=>{
       const effectiveDays = Math.max(1, Math.min(w, totalHistoryDays));
-      v[w] = (unitsPerWindow[w].get(sku) || 0) / effectiveDays;
+      const from = addDaysIso(maxDate, -(effectiveDays - 1));
+      const inStock = effectiveDays - outDaysIn(sku, from, maxDate);
+      v[w] = inStock >= 1 ? (unitsPerWindow[w].get(sku) || 0) / inStock : 0;
     });
     const firstSale = firstSaleBySku.get(sku);
     const totalUnits = totalUnitsBySku.get(sku) || 0;
     const histDays = firstSale ? Math.max(1, daysBetweenIso(firstSale, maxDate) + 1) : totalHistoryDays;
-    v.historical = totalUnits / histDays;
+    const histIn = firstSale ? Math.max(1, histDays - outDaysIn(sku, firstSale, maxDate)) : histDays;
+    v.historical = totalUnits / histIn;
     result.set(sku, v);
   });
   return { velocities: result, totalHistoryDays, maxDate };
+}
+
+/* ¿El SKU estuvo sin stock ese día? (foto diaria de data/inventario.json, desde el 2-nov-2026) */
+function isStockOutDay(sku, iso){
+  const m = window.__stockOutDays; if (!m || !sku) return false;
+  const s = m.get(sku); return !!(s && s.has(iso));
 }
 
 function coverageDays(stock, vel){
@@ -3571,9 +3623,9 @@ function renderAll(){
   const prodsPrevMap    = groupSum(monthAgoData, r=>r.producto);
 
   const marginSummary = computeMarginSummary(data);
-  document.getElementById('auxMargen').textContent = marginSummary.ventaConCosto>0 ? fmtCLP(marginSummary.margen) : "—";
+  document.getElementById('auxMargen').textContent = marginSummary.ventaConCosto>0 ? fmtCLP(sinIVA(marginSummary.margen)) : "—";
   document.getElementById('auxMargenLabel').textContent =
-    marginSummary.ventaConCosto ? `Margen (${marginSummary.margenPct.toFixed(0)}%)` : 'Margen';
+    marginSummary.ventaConCosto ? `Margen sin IVA (${marginSummary.margenPct.toFixed(0)}%)` : 'Margen sin IVA';
   setDeltaBadge('auxMargenDelta', marginSummary.margen, prevMargin.margen, heroHas && marginSummary.ventaConCosto>0 && prevMargin.ventaConCosto>0);
 
   if (data.length){
@@ -3667,7 +3719,7 @@ function renderAll(){
   const margenPorBoleta = kpi.boletas > 0 ? marginSummary.margen / kpi.boletas : 0;
   const prevMargenPorBoleta = prevKpi.boletas > 0 ? prevMargin.margen / prevKpi.boletas : 0;
   const mbEl = document.getElementById('auxMargenBoleta');
-  if (mbEl) mbEl.textContent = marginSummary.ventaConCosto>0 ? fmtCLP(margenPorBoleta) : "—";
+  if (mbEl) mbEl.textContent = marginSummary.ventaConCosto>0 ? fmtCLP(sinIVA(margenPorBoleta)) : "—";
   setDeltaBadge('auxMargenBoletaDelta', margenPorBoleta, prevMargenPorBoleta, heroHas && marginSummary.ventaConCosto>0 && prevMargin.ventaConCosto>0);
 
   // La comparación del diagnóstico sigue los mismos filtros y fechas que los indicadores.
@@ -4061,7 +4113,7 @@ function renderGapAnalisis(data){
     const esStar = codigosVol.has(p.key) && codigosMargen.has(p.key);
     return `<tr style="transition:background .15s;" onmouseover="this.style.background='var(--surface-2)'" onmouseout="this.style.background=''">
       ${nameCell(esc(p.nombre), esStar)}
-      <td style="padding:7px 12px;border-bottom:1px solid var(--border);text-align:right;font-family:var(--font-mono);font-size:12.5px;">${fmtCLP(p.margenAbs)}</td>
+      <td style="padding:7px 12px;border-bottom:1px solid var(--border);text-align:right;font-family:var(--font-mono);font-size:12.5px;">${fmtCLP(sinIVA(p.margenAbs))}</td>
       <td style="padding:7px 12px;border-bottom:1px solid var(--border);text-align:right;font-family:var(--font-mono);font-size:12.5px;color:var(--sage);">${p.margenPct!==null?p.margenPct.toFixed(1)+'%':'—'}</td>
     </tr>`;
   }).join('') || '<tr><td colspan="3" style="color:var(--muted-dim);padding:10px;">Sin datos de costo</td></tr>';
@@ -4205,7 +4257,7 @@ function renderMatriz(data){
     const mPct   = p.margenPct !== null ? ` · ${p.margenPct.toFixed(0)}%` : '';
     return `<div class="rent-pill">
       <span class="rent-pill-name" title="${esc(p.nombre)}">${esc(nombre)}</span>
-      <span class="rent-pill-vals">${fmtNum(p.unidades)}u · ${fmtCLP(p.margenAbs)}${mPct}</span>
+      <span class="rent-pill-vals">${fmtNum(p.unidades)}u · ${fmtCLP(sinIVA(p.margenAbs))} s/IVA${mPct}</span>
     </div>`;
   }
 
@@ -5237,20 +5289,31 @@ function renderCapitalKpis(all){
   // Rotación: venta mensual / capital. Usamos ventas del mes actual.
   const hoyD = new Date();
   const mesStart = `${hoyD.getFullYear()}-${String(hoyD.getMonth()+1).padStart(2,'0')}-01`;
-  const ventaMes = allRecords.filter(r => r.fecha >= mesStart).reduce((s,r) => s+(r.venta||0), 0);
-  const rotacion = capitalTotal > 0 ? ventaMes / capitalTotal : null;
+  const recsMes = allRecords.filter(r => r.fecha >= mesStart);
+  const ventaMes = recsMes.reduce((s,r) => s+(r.venta||0), 0);
+  // El capital está a COSTO: hay que compararlo con el costo de lo vendido, no con la venta a precio
+  // (comparar costo contra precio subestimaba los días de cobertura y exageraba la rotación).
+  const msMes = computeMarginSummary(recsMes);
+  const ratioCosto = msMes.ventaConCosto > 0 ? msMes.costoTotal / msMes.ventaConCosto : null;
+  const costoVendidoMes = ratioCosto !== null ? ventaMes * ratioCosto : null;
+  const diasMesTmp = hoyD.getDate();
+  // Rotación llevada a 30 días (antes se dividía lo vendido en el mes en curso, que el día 5 da ~1/6)
+  const rotacion = capitalTotal > 0 && costoVendidoMes !== null && diasMesTmp > 0 ? (costoVendidoMes / diasMesTmp * 30) / capitalTotal : null;
 
-  // Cobertura estimada en días = capital / (venta diaria)
+  // Cobertura estimada en días = capital a costo / costo vendido por día
   const diasEnMes = hoyD.getDate();
-  const ventaDiaria = diasEnMes > 0 ? ventaMes / diasEnMes : 0;
-  const coberturaDias = ventaDiaria > 0 ? capitalTotal / ventaDiaria : null;
+  const costoDiario = diasEnMes > 0 && costoVendidoMes !== null ? costoVendidoMes / diasEnMes : 0;
+  const coberturaDias = costoDiario > 0 ? capitalTotal / costoDiario : null;
+  // GMROI mensual: margen bruto del mes / capital en inventario (ambos sin IVA, la razón no cambia)
+  const gmroi30 = capitalTotal > 0 && msMes.ventaConCosto > 0 && diasMesTmp > 0 ? (msMes.margen * (ventaMes / msMes.ventaConCosto) / diasMesTmp * 30) / capitalTotal : null;
 
   // Actualizar KPIs del catálogo
   const set = (id, val) => { const el = document.getElementById(id); if(el) el.textContent = val; };
-  set('kpiCapitalTotal', fmtCLP(capitalTotal));
-  set('kpiCapitalSinMovimiento', fmtCLP(capitalSinMov));
+  set('kpiCapitalTotal', fmtCLP(sinIVA(capitalTotal)));
+  set('kpiCapitalSinMovimiento', fmtCLP(sinIVA(capitalSinMov)));
   set('kpiRotacion', rotacion !== null ? rotacion.toFixed(1)+'×/mes' : '—');
   set('kpiCoberturaDias', coberturaDias !== null ? Math.round(coberturaDias)+' días' : '—');
+  set('kpiGmroi', gmroi30 !== null ? '$' + gmroi30.toFixed(2).replace('.', ',') : '—');
 
   const notaEl = document.getElementById('kpiCapitalSinMovNota');
   if (notaEl) notaEl.textContent = sinMovimiento.length ? `(${sinMovimiento.length} prods >14d sin venta)` : '';
@@ -5264,10 +5327,10 @@ function renderCapitalKpis(all){
   // Actualizar hero
   const heroEl = document.getElementById('auxInventario');
   const heroLbl = document.getElementById('auxInventarioLabel');
-  if (heroEl) heroEl.textContent = fmtCLP(capitalTotal);
+  if (heroEl) heroEl.textContent = fmtCLP(sinIVA(capitalTotal));
   if (heroLbl) heroLbl.textContent = coberturaDias !== null
-    ? `Inventario · ${Math.round(coberturaDias)}d cobertura`
-    : 'Capital inventario';
+    ? `Inventario s/IVA · ${Math.round(coberturaDias)}d cobertura`
+    : 'Capital inventario s/IVA';
 
   // Guardar lista completa para filtrado
   window._capitalSinMovimiento = [...sinMovimiento].sort((a,b) => b.costoTotal - a.costoTotal);
@@ -5321,7 +5384,7 @@ function filterCapitalTable(){
     </tr>`;
   }).join('');
 
-  if (countEl) countEl.textContent = `${fmtNum(list.length)} producto${list.length!==1?'s':''} · ${fmtCLP(list.reduce((s,p)=>s+p.costoTotal,0))} total`;
+  if (countEl) countEl.textContent = `${fmtNum(list.length)} producto${list.length!==1?'s':''} · ${fmtCLP(sinIVA(list.reduce((s,p)=>s+p.costoTotal,0)))} total sin IVA`;
   if (notaEl)  notaEl.textContent  = `${fmtNum(window._capitalSinMovimiento.length)} productos sin movimiento en más de 14 días. Ordenados por mayor capital inmovilizado. Cobertura en rojo = más de 40 días de stock.`;
 }
 
@@ -5799,6 +5862,7 @@ function loadRecords(rawRows, sourceLabel, badgeClass){
     return;
   }
   allRecords = mapped;
+  relabelNamelessRecords();
   document.getElementById('sourceBadge').textContent = sourceLabel;
   document.getElementById('sourceBadge').className = 'badge ' + (badgeClass||'');
   const now = new Date();
@@ -5919,7 +5983,7 @@ window.addEventListener('error', (e)=>{
 
 function applyStockFallback(){
   growthStockSource = 'respaldo incluido en el archivo (no actualizado en vivo)';
-  stockMap = new Map(STOCK_FALLBACK.filter(r => r.sku).map(r => [r.sku, r]));
+  stockMap = new Map(STOCK_FALLBACK.filter(r => r.sku).map(r => [r.sku, markNameless({...r})]));
   const byName = new Map();
   STOCK_FALLBACK.forEach(r=>{
     const nameKey = r.producto.toLowerCase();
@@ -5941,10 +6005,42 @@ async function bootStock(){
     growthStockSource = 'Google Sheet cargado en esta sesión';
   } catch (e){
     applyStockFallback();
+    showStockFallbackWarning(e);
   }
+  relabelNamelessRecords();
   populateCategoryFilterOptions();
   renderAll();
+  renderNamelessAlert();
 }
+
+/* Si la hoja Stock no carga, el panel usa un respaldo viejo (septiembre). Avisarlo fuerte:
+   comprar o liquidar con ese stock sería decidir con datos de hace meses. */
+function showStockFallbackWarning(err){
+  if (document.getElementById('stockFallbackWarn')) return;
+  const div = document.createElement('div');
+  div.id = 'stockFallbackWarn';
+  div.setAttribute('role', 'alert');
+  div.style.cssText = 'position:sticky;top:0;z-index:9999;background:#b42318;color:#fff;padding:10px 16px;font:600 14px/1.4 system-ui,sans-serif;text-align:center';
+  div.textContent = 'No se pudo leer la hoja Stock (' + (err && err.message ? err.message : 'error de conexión') + '). Stock, costos y compras sugeridas vienen de un respaldo antiguo: no los uses para comprar ni liquidar. Recarga la página.';
+  document.body.insertBefore(div, document.body.firstChild);
+}
+
+/* Alerta: productos que la caja exporta sin nombre ni categoría */
+function renderNamelessAlert(){
+  const el = document.getElementById('saludSinNombre');
+  if (!el) return;
+  const list = [...stockMap.values()].filter(s => s.sinNombre).sort((a,b) => (b.costo*Math.max(0,b.stock)) - (a.costo*Math.max(0,a.stock)));
+  if (!list.length){ el.hidden = true; return; }
+  const cap = list.reduce((a,s) => a + (s.costo||0)*Math.max(0, s.stock||0), 0);
+  el.hidden = false;
+  el.innerHTML = '<h3>Productos sin nombre ni categoría en la caja (' + list.length + ')</h3>' +
+    '<p class="card-sub">La caja los exporta solo con marca o formato ("200 cc", "Buzz Ballz 0"). En el panel aparecen como «… · SKU … (sin nombre en caja)». ' +
+    'Corrígelos en el sistema de caja: asigna categoría y nombre. Inventario a costo en estos productos: <b>' + fmtCLP(cap) + '</b>.</p>' +
+    '<div class="salud-scroll"><table class="salud-table"><thead><tr><th>Como llega hoy</th><th>SKU</th><th class="r">Stock</th><th class="r">Costo</th><th class="r">Precio</th></tr></thead><tbody>' +
+    list.map(s => '<tr><td>' + escapeHtmlSafe(s.nombreCaja || '—') + '</td><td>' + s.sku + '</td><td class="r">' + fmtNum(s.stock) + '</td><td class="r">' + fmtCLP(s.costo) + '</td><td class="r">' + fmtCLP(s.precio) + '</td></tr>').join('') +
+    '</tbody></table></div>';
+}
+function escapeHtmlSafe(t){ return String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
 async function loadAllMonthSheets(){
   setStatus(`Conectando a tu Google Sheet (${CONFIG.monthSheets.length} pestaña${CONFIG.monthSheets.length===1?'':'s'})…`, false);
@@ -7385,19 +7481,28 @@ function measure(m, doneIso){
   if (after < 7) return {pending:true, txt:'Midiendo… faltan ' + (7-after) + ' día(s) de ventas'};
   const a0 = addDaysIso(doneIso, 1), a1 = addDaysIso(doneIso, 7), b0 = addDaysIso(doneIso, -6), b1 = doneIso;
   const keys = m.keys ? new Set(m.keys) : null;
-  let va = 0, vb = 0;
+  /* Diferencia en diferencias: el cambio de lo medido se compara con el cambio del resto del local
+     en las mismas fechas (grupo de comparación). Así la quincena, el clima o un feriado, que mueven
+     todo el local, no se confunden con el efecto de la acción. */
+  let va = 0, vb = 0, ca = 0, cb = 0;
   allRecords.forEach(r => {
     const inA = r.fecha >= a0 && r.fecha <= a1, inB = r.fecha >= b0 && r.fecha <= b1;
     if (!inA && !inB) return;
-    let val;
-    if (m.kind === 'prods'){ if (!keys.has(productKey(r))) return; val = r.cantidad; }
-    else if (m.kind === 'block'){ const h = r.hora ? parseInt(r.hora,10) : -1; if (wdOf(r.fecha) !== m.w || h < m.a || h >= m.z) return; val = r.venta; }
+    let val = null, ctl = null;
+    if (m.kind === 'prods'){ if (keys.has(productKey(r))) val = r.cantidad; else ctl = r.cantidad; }
+    else if (m.kind === 'block'){ const h = r.hora ? parseInt(r.hora,10) : -1; if (wdOf(r.fecha) !== m.w) return; if (h >= m.a && h < m.z) val = r.venta; else ctl = r.venta; }
     else val = r.venta;
-    if (inA) va += val; else vb += val;
+    if (val !== null){ if (inA) va += val; else vb += val; }
+    if (ctl !== null){ if (inA) ca += ctl; else cb += ctl; }
   });
-  if (!vb) return {pending:false, txt:'Antes: 0 · después: ' + (m.kind === 'prods' ? fmtNum(va) + ' u' : money(va))};
-  const pct = (va/vb-1)*100, f = v => m.kind === 'prods' ? fmtNum(v) + ' u' : money(v);
-  return {pending:false, pct, txt:'7 días después vs 7 antes: ' + f(vb) + ' → ' + f(va) + ' (' + fPct(pct) + ' en ' + m.label + ')'};
+  const f = v => m.kind === 'prods' ? fmtNum(v) + ' u' : money(v);
+  if (!vb) return {pending:false, txt:'Antes: 0 · después: ' + f(va)};
+  const raw = (va/vb-1)*100;
+  if (cb > 0 && ca > 0){
+    const ctlPct = (ca/cb-1)*100, pct = ((va/vb)/(ca/cb)-1)*100;
+    return {pending:false, pct, txt:'7 días después vs 7 antes: ' + f(vb) + ' → ' + f(va) + ' (' + fPct(raw) + ' en ' + m.label + '). El resto del local cambió ' + fPct(ctlPct) + ' → efecto neto estimado ' + fPct(pct) + '. Una sola semana tiene ruido: repítela antes de concluir.'};
+  }
+  return {pending:false, pct:raw, txt:'7 días después vs 7 antes: ' + f(vb) + ' → ' + f(va) + ' (' + fPct(raw) + ' en ' + m.label + '). Sin grupo de comparación: puede deberse a la quincena, el clima o un feriado.'};
 }
 
 /* ---------- meta mensual ---------- */
@@ -7441,7 +7546,30 @@ function build(){
   if (root.BotiWx){ try { root.BotiWx.planGens(B, acts); } catch(e){ console.error('Plan clima:', e); } }
   if (root.BotiMkt){ try { root.BotiMkt.planGens(B, acts); } catch(e){ console.error('Plan marketing:', e); } }
   if (root.BotiNeuro){ try { root.BotiNeuro.planGens(B, acts); } catch(e){ console.error('Plan neuroventas:', e); } }
-  acts.forEach(a => { a.score = (a.tipo==='Control' ? 0 : (a.impacto||0)) * CONF_W[a.conf] * (a.tipo === 'Liberar caja' ? 0.5 : 1); });
+  /* Prioridad por MARGEN sin IVA, no por venta: reponer un cigarro (≈6% de margen) no vale lo mismo
+     que reponer un snack (≈30%). La mayoría de los generadores estiman venta; se convierte con el
+     margen % de los productos de la acción (o el de la tienda si no hay costo). */
+  let vS = 0, cS = 0; B.P.forEach(p => { if (p.costo && p.precio){ const u = p.u28; vS += u*p.precio; cS += u*p.costo; } });
+  const mTienda = vS > 0 ? (vS - cS)/vS : null;
+  const mDe = keys => { let v = 0, c = 0; (keys||[]).forEach(k => { const p = B.P.get(k); if (p && p.costo && p.precio){ const u = Math.max(1, p.u28); v += u*p.precio; c += u*p.costo; } }); return v > 0 ? (v - c)/v : mTienda; };
+  acts.forEach(a => {
+    const lbl = a.impactoLbl || '';
+    if (a.tipo === 'Control'){ a.margenSem = null; }
+    else if (/margen/i.test(lbl)){ a.margenSem = sinIVA(a.impacto || 0); a.ventaSem = null; }
+    else {
+      const m = mDe(a.medir && a.medir.keys);
+      a.ventaSem = a.impacto || 0;
+      a.margenSem = m !== null ? sinIVA(a.ventaSem * m) : null;
+    }
+    /* Un partido o un feriado suben la venta con o sin tu acción: ese monto no es efecto de la acción,
+       es lo que puedes perder si te falta stock o frío ese día. */
+    if (a.tipo === 'Calendario' || /venta extra (en juego|esperada) ese d/i.test(lbl)){
+      a.enRiesgo = true;
+      a.impactoLbl = 'en juego ese día si te falta stock (el alza ocurre igual; no es venta extra por la acción)';
+    }
+    const base = a.margenSem !== null && a.margenSem !== undefined ? a.margenSem : sinIVA((a.impacto||0) * (mTienda || 0.2));
+    a.score = (a.tipo==='Control' ? 0 : base) * CONF_W[a.conf] * (a.tipo === 'Liberar caja' ? 0.5 : 1);
+  });
   acts.sort((a,b) => b.score - a.score);
   return {B, acts};
 }
@@ -7461,8 +7589,16 @@ function card(a, i, done){
       '<div class="pl-actions">' + copyBtns + (done ? '<button class="pl-undo" data-act="' + esc(a.id) + '">Volver a pendientes</button>' :
         '<button class="primary pl-done" data-act="' + esc(a.id) + '">✓ La hice</button><button class="ghost pl-skip" data-act="' + esc(a.id) + '">Descartar</button>') + '</div>' +
       '<div class="pl-copy" hidden></div></div>' +
-    '<div class="pl-imp"><b class="' + (a.tipo==='Control'?'bc-control':'pos') + '">' + (a.tipo==='Control'?'':'+') + money(a.impacto) + '</b><span>' + esc(a.impactoLbl || 'venta estimada/semana') + '</span><span class="rc-tag ' + (a.conf === 'alta' ? 'rc-good' : a.conf === 'media' ? 'rc-warn' : '') + '">' + CONF_TXT[a.conf] + '</span></div>' +
+    '<div class="pl-imp">' + impHtml(a) + '<span class="rc-tag ' + (a.conf === 'alta' ? 'rc-good' : a.conf === 'media' ? 'rc-warn' : '') + '">' + CONF_TXT[a.conf] + '</span></div>' +
   '</div>';
+}
+function impHtml(a){
+  if (a.tipo === 'Control') return '<b class="bc-control">' + money(a.impacto) + '</b><span>' + esc(a.impactoLbl || '') + '</span>';
+  if (a.margenSem !== null && a.margenSem !== undefined){
+    const venta = a.ventaSem ? '<small class="bc-concepto">≈ ' + money(a.ventaSem) + ' de venta</small>' : '';
+    return '<b class="pos">' + (a.enRiesgo ? '' : '+') + money(a.margenSem) + '</b><span>margen sin IVA · ' + esc(a.impactoLbl || 'estimado por semana') + '</span>' + venta;
+  }
+  return '<b class="pos">+' + money(a.impacto) + '</b><span>' + esc(a.impactoLbl || 'venta estimada/semana') + ' (sin costo para estimar margen)</span>';
 }
 function weeklyMessage(acts){
   const parts = [];
@@ -7499,7 +7635,7 @@ function render(){
   if(controles.length)h+='<div class="card pl-donebox"><h3>Control de caja</h3><p class="card-sub">Conciliar por separado. Estos montos ya se cobraron y requieren revisión.</p><div class="pl-list">'+controles.map((a,i)=>card(a,i,false)).join('')+'</div></div>';
   const msg = weeklyMessage(top.concat(more));
   if (msg) h += '<div class="card pl-wsp"><h3>Mensaje de la semana para el club de WhatsApp</h3><p class="card-sub">Arma solo con las promos del plan. Revísalo, ajústalo y envíalo.</p><textarea id="plWeekly" rows="9">' + esc(msg) + '</textarea><div class="pl-actions"><button class="primary" id="plWeeklyCopy">Copiar mensaje</button></div></div>';
-  if (done.length) h += '<div class="card pl-donebox"><h3>Acciones hechas y su resultado</h3><p class="card-sub">Compara 7 días después vs 7 días antes de marcarla (los eventos, contra un día normal)</p><div class="pl-list">' + done.map((a,i) => card(a, i, true)).join('') + '</div></div>';
+  if (done.length) h += '<div class="card pl-donebox"><h3>Acciones hechas y su resultado</h3><p class="card-sub">Compara 7 días después vs 7 días antes de marcarla, descontando cómo cambió el resto del local en esas mismas fechas (los eventos, contra un día normal)</p><div class="pl-list">' + done.map((a,i) => card(a, i, true)).join('') + '</div></div>';
   if (skipped.length) h += '<p class="rc-foot">' + skipped.length + ' acción(es) descartada(s). <a href="#" id="plRestore">Volver a mostrarlas</a></p>';
   h += '<p class="rc-foot">Lo que marcas queda guardado en este navegador. Usa "Respaldar" para pasarlo a otro computador o al celular. Los textos con alcohol incluyen la advertencia de venta a mayores de 18 años.</p>';
   host.innerHTML = h;
@@ -7510,7 +7646,7 @@ function renderTeaser(top){
   if (!top.length){ t.style.display = 'none'; return; }
   t.style.display = '';
   t.innerHTML = '<div class="adv-head"><div><span class="adv-eyebrow">Plan de acción · para subir la venta</span><h3>Prioridades de esta semana</h3></div><button class="primary" id="planGo">Ver plan completo</button></div>' +
-    '<ol class="pl-teaser">' + top.slice(0,3).map(a => '<li><span>' + esc(a.titulo) + '<small class="bc-concepto">' + esc(a.impactoLbl || 'venta estimada por semana') + '</small></span><b class="pos">+' + money(a.impacto) + '</b></li>').join('') + '</ol>';
+    '<ol class="pl-teaser">' + top.slice(0,3).map(a => { const hasM = a.margenSem !== null && a.margenSem !== undefined; return '<li><span>' + esc(a.titulo) + '<small class="bc-concepto">' + (hasM ? 'margen sin IVA · ' : '') + esc(a.impactoLbl || 'venta estimada por semana') + '</small></span><b class="pos">' + (a.enRiesgo ? '' : '+') + money(hasM ? a.margenSem : a.impacto) + '</b></li>'; }).join('') + '</ol>';
   $('planGo').onclick = () => { const l = document.querySelector('#quickNav a[href="#seccion-plan"]'); if (l) l.click(); };
 }
 function printSign(text){
@@ -9965,6 +10101,12 @@ async function loadAuto(){
       else (f.items || []).forEach(it => { if (it.sku && it.stock !== null && isFinite(it.stock)) items[it.sku] = +it.stock; });
       const t = String(f.capturado_en || f.fecha || ''); return {t:t.length >= 16 ? t.slice(0, 16) : t + 'T08:00', items, src:'auto'}; }).filter(f => /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(f.t));
     autoState = 'ok';
+    /* Días sin stock por SKU según la foto diaria: se usan para no tratar un quiebre como "no hay demanda"
+       (ritmo de venta, elasticidad y línea base de promociones). */
+    const out = new Map();
+    fotosAuto.forEach(f => { const d = f.t.slice(0, 10); Object.entries(f.items).forEach(([sku, st]) => { if (st <= 0){ if (!out.has(sku)) out.set(sku, new Set()); out.get(sku).add(d); } }); });
+    window.__stockOutDays = out;
+    window.__stockOutVer = (window.__stockOutVer || 0) + 1;
   } catch(e){ autoState = 'off'; }
   memo = null; try { if (typeof renderAll === 'function' && allRecords.length) renderAll(); else render(); } catch(e){}
 }
@@ -10143,7 +10285,9 @@ readLocal();
 if (typeof renderAll === 'function'){ const prev = renderAll; renderAll = function(){ prev.apply(this, arguments); try { render(); } catch(e){ console.error('Inventario:', e); } }; }
 let autoAsked = false;
 function wantAuto(){ if (autoAsked) return; autoAsked = true; loadAuto(); }
-if (location.hash === '#seccion-inventario') wantAuto();
+/* Las fotos diarias también sirven para descontar los días sin stock del ritmo de venta, la elasticidad
+   y las promociones: se cargan siempre, poco después de abrir el panel. */
+if (location.hash === '#seccion-inventario') wantAuto(); else setTimeout(wantAuto, 1500);
 document.addEventListener('click', e => { if (e.target.closest('a[href="#seccion-inventario"]')) wantAuto(); });
 })(typeof globalThis !== 'undefined' ? globalThis : this);
 
@@ -11800,22 +11944,22 @@ function renderKill(){
   let tope=false;
   if(useFloor&&costo){const piso=costo*(1+fp);let p2=rnd?roundPrice(piso):piso;if(rnd&&p2<piso)p2+=(piso>=990?100:10);if(nuevo<piso){nuevo=Math.min(precio,Math.ceil(p2));tope=true;}}
   const mHoy=costo?(precio-costo)/precio*100:null, mNew=costo?(nuevo-costo)/nuevo*100:null;
-  const perd=(precio-nuevo)*k.stock, caja=nuevo*k.stock;
-  lost+=perd;cash+=caja;if(costo)margNew+=(nuevo-costo)*k.stock;if(tope)capped++;if(mNew!==null&&mNew<0)below++;
+  const perd=sinIVA((costo||0)*k.stock), caja=sinIVA(nuevo*k.stock);
+  lost+=perd;cash+=caja;if(costo)margNew+=sinIVA((nuevo-costo)*k.stock);if(tope)capped++;if(mNew!==null&&mNew<0)below++;
   return {k,precio,costo,nuevo,mHoy,mNew,perd,caja,tope,dReal:(1-nuevo/precio)*100};
  });
- $('saludKillMeta').textContent=x.kill.length?$$(x.killCap)+' inmovilizado (a costo) en '+x.kill.length+' productos que no rotan. No recomprar; si en 4 semanas no se mueven, combo o descuento mayor. Salir antes del '+dm(exitD)+'.':'';
+ $('saludKillMeta').textContent=x.kill.length?$$(sinIVA(x.killCap))+' inmovilizado (a costo, sin IVA) en '+x.kill.length+' productos que no rotan. No recomprar; si en 4 semanas no se mueven, combo o descuento mayor. Salir antes del '+dm(exitD)+'.':'';
  $('killSummary').innerHTML=x.kill.length?
-  '<div><span>Caja que recuperas</span><b>'+$$(cash)+'</b></div>'+
-  '<div><span>Margen que se pierde</span><b class="neg">−'+$$(lost)+'</b></div>'+
-  '<div><span>Margen que aún ganas</span><b class="'+(margNew<0?'neg':'pos')+'">'+$$(margNew)+'</b></div>'+
+  '<div><span>Caja que recuperas (s/IVA)</span><b>'+$$(cash)+'</b></div>'+
+  '<div><span>Capital que liberas (s/IVA)</span><b>'+$$(lost)+'</b></div>'+
+  '<div><span>Ganancia sobre costo (s/IVA)</span><b class="'+(margNew<0?'neg':'pos')+'">'+$$(margNew)+'</b></div>'+
   '<div><span>Topados al piso</span><b>'+capped+'</b><small>'+(useFloor?'quedarían bajo costo + '+Math.round(fp*100)+'%':(below?below+' se venderían bajo costo':'ninguno bajo costo'))+'</small></div>':'';
  const pc=v=>v===null?'—':Math.round(v)+'%';
  $('saludKill').innerHTML=rows.slice(0,40).map(r=>{const k=r.k;
   if(r.precio===null) return '<tr><td>'+esc(k.name)+'</td><td class="r">'+n0(k.stock)+'</td><td class="r">'+(k.costo?$$(k.costo):'—')+'</td><td class="r" colspan="6" style="color:var(--muted)">Sin precio en la hoja Stock</td><td>'+(k.lastSale?dm(k.lastSale):'sin venta')+'</td></tr>';
   return '<tr><td>'+esc(k.name)+'</td><td class="r">'+n0(k.stock)+'</td><td class="r">'+(r.costo?$$(r.costo):'—')+'</td><td class="r">'+$$(r.precio)+'</td><td class="r">'+pc(r.mHoy)+'</td>'+
    '<td class="r"><b>'+$$(r.nuevo)+'</b><small class="kd">−'+Math.round(r.dReal)+'%'+(r.tope?' · piso':'')+'</small></td>'+
-   '<td class="r '+(r.mNew!==null&&r.mNew<0?'neg':'')+'">'+pc(r.mNew)+'</td><td class="r neg">−'+$$(r.perd)+'</td><td class="r">'+$$(r.caja)+'</td><td>'+(k.lastSale?dm(k.lastSale):'sin venta')+'</td></tr>';}).join('')
+   '<td class="r '+(r.mNew!==null&&r.mNew<0?'neg':'')+'">'+pc(r.mNew)+'</td><td class="r">'+$$(r.perd)+'</td><td class="r">'+$$(r.caja)+'</td><td>'+(k.lastSale?dm(k.lastSale):'sin venta')+'</td></tr>';}).join('')
   ||'<tr><td colspan="10">No hay productos lentos con capital relevante.</td></tr>';
 }
 document.addEventListener('click',e=>{const b=e.target.closest('#killPills button');if(!b)return;document.querySelectorAll('#killPills button').forEach(x=>x.classList.toggle('on',x===b));renderKill();});
@@ -12208,7 +12352,7 @@ document.addEventListener('click',e=>{ const t=e.target.closest('.adv-toggle,.ad
 <script>
 /* ===== Precios y promociones: rentabilidad incremental + elasticidad de precio =====
    Promos: cada episodio (días seguidos con el producto rebajado) se compara con su línea base:
-   mismo día de la semana 1–4 semanas antes, sin rebaja, ajustada por el movimiento del resto del local
+   mismo día de la semana 1–8 semanas antes (sin contar días sin stock), sin rebaja, ajustada por el movimiento del resto del local
    ese día. Descompone (van Heerde, Leeflang y Wittink, 2004; Ailawadi et al., 2006):
      · margen extra del producto · subsidio (descuento a quienes igual iban a comprar)
      · canibalización (margen del resto de su categoría) · caída posterior (compras adelantadas;
@@ -12233,7 +12377,7 @@ const sd=a=>{ if(a.length<2) return 0; const m=mean(a); return Math.sqrt(a.reduc
 let memo=null, flt='todas', sel=null, costOverride={}, rangeDays=180, pview='prod';
 
 function prep(){
-  const key=allRecords.length+'|'+(typeof stockMap!=='undefined'?stockMap.size:0);
+  const key=allRecords.length+'|'+(typeof stockMap!=='undefined'?stockMap.size:0)+'|'+(window.__stockOutVer||0);
   if(memo&&memo.key===key) return memo;
   const cost=sku=>{ const s=sku&&stockMap.get(sku); return s&&s.costo>0?s.costo:null; };
   const open=new Map();            // día -> {v, b:Set boletas, cat:Map}
@@ -12313,7 +12457,7 @@ function promos(M){
       const span=[]; for(let d=E.from; d<=E.to; d=add(d,1)) if(M.open.has(d)) span.push(d);
       const q=span.reduce((a,d)=>a+((s.byD.get(d)||{}).q||0),0); if(q<3) return;
       // línea base de un día: mismo día de semana 1–4 semanas antes, sin rebaja, ajustada por el resto del local
-      const baseOf=(d,f)=>{ const v=[], adj=[]; for(let k=1;k<=8;k++){ const x=add(d,-7*k); if(!M.open.has(x)||s.promo.has(x)) continue; v.push(f(x)); const o=otherCatSales(s,x); if(o>0) adj.push(otherCatSales(s,d)/o); } if(v.length<2) return null; const a=adj.length?Math.min(1.6,Math.max(0.6,mean(adj))):1; return mean(v)*a; };
+      const baseOf=(d,f)=>{ const v=[], adj=[]; for(let k=1;k<=8;k++){ const x=add(d,-7*k); if(!M.open.has(x)||s.promo.has(x)||(!s.byD.has(x)&&isStockOutDay(s.sku,x))) continue; v.push(f(x)); const o=otherCatSales(s,x); if(o>0) adj.push(otherCatSales(s,d)/o); } if(v.length<2) return null; const a=adj.length?Math.min(1.6,Math.max(0.6,mean(adj))):1; return mean(v)*a; };
       const R=mean(span.map(d=>(s.promo.get(d)||{R:s.reg.get(d)}).R).filter(Boolean));
       let bq=0, ok=true, act=0, base=0, sub=0, oth=0, othB=0, rev=0;
       span.forEach(d=>{ const x=s.byD.get(d)||{q:0,v:0}; const b=baseOf(d,y=>(s.byD.get(y)||{}).q||0); if(b===null){ ok=false; return; }
@@ -12353,6 +12497,7 @@ function elasticities(M){
     const obs=[], rk=[...s.reg.keys()]; let ri=0;
     const f0=s.lines[0].d, f1=s.lines[s.lines.length-1].d;
     M.days.forEach(d=>{ while(ri+1<rk.length&&rk[ri+1]<=d) ri++; if(d<lo) return; const x=s.byD.get(d); if(!x&&!(d>=f0&&d<=f1)) return;
+      if(!x && isStockOutDay(s.sku,d)) return;  // sin stock: no es demanda cero
       const p=x?x.v/x.q:s.reg.get(rk[ri]); if(!(p>0)) return;
       obs.push({d,p,q:x?x.q:0,t:M.traffic(d)}); });
     if(obs.length<20) return;

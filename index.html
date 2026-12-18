@@ -2162,6 +2162,7 @@ const CONFIG = {
   // Pestaña opcional con tus propios eventos (promos, partidos, cortes). Columnas:
   // Fecha | Hora | Evento | Tipo | Grupo | Impacto | Efecto | Nota. Si no existe, se usa el calendario base.
   calendarSheet: 'Calendario',
+  namesSheet: 'Nombres',
   // Pestaña con los pagos exportados de Mercado Pago
   mpSheet: 'MP | Pagos'
 };
@@ -2363,8 +2364,44 @@ function isGenericProductName(name){
 // propio, costo y precio, así que no son teclas de cobro manual: se renombran para que se
 // puedan buscar y no queden fuera del margen, el inventario ni los packs. Corregirlos en la caja
 // (asignar categoría y nombre) los deja con su nombre real en la siguiente actualización.
+/* Nombres corregidos a mano para productos que la caja exporta sin nombre. Se leen de la pestaña
+   "Nombres" del Google Sheet (columnas: Código de barras | Nombre | Categoría opcional) y, mientras
+   no exista, de esta lista base. La corrección de fondo sigue siendo ponerles nombre en la caja. */
+const NAME_OVERRIDES_BASE = {
+  '850042638743': {nombre:'Buzzballz Berry Cherry Limeade 200 cc', categoria:'Líquidos con Alcohol'},
+  '857641002234': {nombre:'Buzz Ballz Cocktails Forbidden Apple', categoria:'Líquidos con Alcohol'}
+};
+let nameOverrides = {...NAME_OVERRIDES_BASE};
+async function loadNameOverrides(){
+  try {
+    const r = await fetch(withCacheBust(monthSheetUrl(CONFIG.namesSheet || 'Nombres')), {cache:'no-store'});
+    if (!r.ok) return;
+    const rows = parseCSV(await r.text());
+    if (!rows.length) return;
+    // Si la pestaña no existe, Google devuelve la primera hoja: exigir las columnas propias.
+    const keys = Object.keys(rows[0]).map(normKey);
+    const kSku = Object.keys(rows[0]).find(k => ['codigodebarras','sku','codigo'].includes(normKey(k)));
+    const kNom = Object.keys(rows[0]).find(k => normKey(k) === 'nombre');
+    const kCat = Object.keys(rows[0]).find(k => normKey(k) === 'categoria');
+    if (!kSku || !kNom || keys.includes('productocompleto') || keys.includes('venta')) return;
+    rows.forEach(row => {
+      const sku = normalizeSku(row[kSku]), nombre = String(row[kNom] || '').trim();
+      if (sku && nombre) nameOverrides[sku] = {nombre, categoria: kCat ? String(row[kCat] || '').trim() : ''};
+    });
+  } catch (e) { /* sin pestaña Nombres: se usa la lista base */ }
+}
+
 function markNameless(r){
   if (!r || !r.sku || String(r.sku).startsWith('N:')) return r;
+  const ov = nameOverrides[r.sku];
+  if (ov && ov.nombre && r.categoria === 'Sin categoría'){
+    r.nombreCaja = r.producto;
+    r.sinNombre = true;
+    r.nombreCorregido = true;
+    r.producto = ov.nombre;
+    if (ov.categoria) r.categoria = ov.categoria;
+    return r;
+  }
   if (r.categoria !== 'Sin categoría' || !(r.costo > 0 || r.precio > 0 || r.stock !== 0)) return r;
   const n = String(r.producto || '').trim();
   const short = n.split(/\s+/).filter(Boolean).length <= 2 || /\s0$/.test(n);
@@ -2379,7 +2416,7 @@ function relabelNamelessRecords(){
   if (!allRecords || !allRecords.length || !stockMap || !stockMap.size) return;
   allRecords.forEach(r => {
     const s = r.sku ? stockMap.get(r.sku) : null;
-    if (s && s.sinNombre && r.producto !== s.producto) r.producto = s.producto;
+    if (s && s.sinNombre && r.producto !== s.producto){ r.producto = s.producto; if (s.nombreCorregido && (!r.categoria || r.categoria === 'Sin categoría')) r.categoria = s.categoria; }
   });
 }
 
@@ -5995,6 +6032,7 @@ function applyStockFallback(){
 
 async function bootStock(){
   if (!CONFIG.stockCsvUrl){ applyStockFallback(); return; }
+  await loadNameOverrides();
   try {
     const r = await fetch(withCacheBust(CONFIG.stockCsvUrl), {cache:'no-store'});
     if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -6036,8 +6074,9 @@ function renderNamelessAlert(){
   el.innerHTML = '<h3>Productos sin nombre ni categoría en la caja (' + list.length + ')</h3>' +
     '<p class="card-sub">La caja los exporta solo con marca o formato ("200 cc", "Buzz Ballz 0"). En el panel aparecen como «… · SKU … (sin nombre en caja)». ' +
     'Corrígelos en el sistema de caja: asigna categoría y nombre. Inventario a costo en estos productos: <b>' + fmtCLP(cap) + '</b>.</p>' +
-    '<div class="salud-scroll"><table class="salud-table"><thead><tr><th>Como llega hoy</th><th>SKU</th><th class="r">Stock</th><th class="r">Costo</th><th class="r">Precio</th></tr></thead><tbody>' +
-    list.map(s => '<tr><td>' + escapeHtmlSafe(s.nombreCaja || '—') + '</td><td>' + s.sku + '</td><td class="r">' + fmtNum(s.stock) + '</td><td class="r">' + fmtCLP(s.costo) + '</td><td class="r">' + fmtCLP(s.precio) + '</td></tr>').join('') +
+    '<p class="card-sub">Mientras tanto puedes nombrarlos tú: crea en el Google Sheet una pestaña <b>Nombres</b> con las columnas <b>Código de barras | Nombre | Categoría</b>. El panel la lee sola al abrirse.</p>' +
+    '<div class="salud-scroll"><table class="salud-table"><thead><tr><th>Como llega hoy</th><th>Nombre en el panel</th><th>SKU</th><th class="r">Stock</th><th class="r">Costo</th><th class="r">Precio</th></tr></thead><tbody>' +
+    list.map(s => '<tr><td>' + escapeHtmlSafe(s.nombreCaja || '—') + '</td><td>' + (s.nombreCorregido ? escapeHtmlSafe(s.producto) : '<span style="color:var(--muted)">sin nombre</span>') + '</td><td>' + s.sku + '</td><td class="r">' + fmtNum(s.stock) + '</td><td class="r">' + fmtCLP(s.costo) + '</td><td class="r">' + fmtCLP(s.precio) + '</td></tr>').join('') +
     '</tbody></table></div>';
 }
 function escapeHtmlSafe(t){ return String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }

@@ -1,14 +1,58 @@
 {
   "version": 1,
-  "generado": "2026-12-20T16:09:36Z",
+  "generado": "2026-12-21T20:15:33Z",
   "fuente": "Meta Marketing API e Instagram Graph API",
   "organico": {
     "cuenta": {
       "usuario": "boticlick.cl",
-      "seguidores": 1224
+      "seguidores": 1227
     },
     "ventana_dias": 90,
     "publicaciones": [
+      {
+        "id": "p_5c3370a2179f4350",
+        "fecha": "2026-12-21",
+        "formato": "carrusel",
+        "caption": "Hay algo que solo ustedes podían responder. 👀\n\nDesde el primer día soñamos con ser más que una botillería para Romeral. ❤️\n\nY parte de ese camino es escucharlos, conocerlos y seguir mejorando junto a ustedes.\n\nPor eso, les hicimos una simple pregunta…\n¿Por qué vienen a @boticlick.cl ?\n\nDesliza para descubrir lo que nos dijeron. 👉\n\nGracias por ser parte de esta historia. ❤️",
+        "permalink": "https://www.instagram.com/p/DhNzg8tEUmC/",
+        "imagen": "media/p_5c3370a2179f4350.webp",
+        "alcance": 123,
+        "visualizaciones": 272,
+        "me_gusta": 6,
+        "comentarios": 0,
+        "compartidos": 2,
+        "guardados": 0,
+        "interacciones": 13,
+        "tasa_interaccion": 0.1057,
+        "tematicas": [],
+        "tipos_hook": [
+          "intriga"
+        ]
+      },
+      {
+        "id": "p_9075f250ea58220d",
+        "fecha": "2026-12-20",
+        "formato": "imagen",
+        "caption": "¿Ven por qué les decíamos que le pidieran foto de la boleta al que mandaban a comprar? 👀😂\n\n¡Salió la boleta N° 60.000 y acá tenemos a nuestro feliz ganador! 🥳👏\n\nEsta vez invitó @boticlick.cl 🔥\n\nGracias, Romeral, por cada “pasemos a la Boti”. Son ustedes los que hacen posible todo esto.\n\nY ahora la pregunta es…\n\n¿La repetimos para la 70.000? 👀🔥",
+        "permalink": "https://www.instagram.com/p/DhLsMxTRnZz/",
+        "imagen": "media/p_9075f250ea58220d.webp",
+        "alcance": 201,
+        "visualizaciones": 470,
+        "me_gusta": 13,
+        "comentarios": 4,
+        "compartidos": 2,
+        "guardados": 0,
+        "interacciones": 22,
+        "tasa_interaccion": 0.1095,
+        "tematicas": [
+          "sorteo"
+        ],
+        "tipos_hook": [
+          "pregunta",
+          "intriga",
+          "llamado_a_la_accion"
+        ]
+      },
       {
         "id": "p_401dd0ef09b2d72b",
         "fecha": "2026-12-16",
@@ -16,14 +60,14 @@
         "caption": "¿Te atreverías a mandársela? 👀\n\nY si te pregunta quién más va, dile…\nA la Guinda va todo #Romeral, pero a Boticlick podemos ir los dos solos. 😳🔥",
         "permalink": "https://www.instagram.com/p/DhBpGgGTjjh/",
         "imagen": "media/p_401dd0ef09b2d72b.webp",
-        "alcance": 298,
-        "visualizaciones": 641,
+        "alcance": 302,
+        "visualizaciones": 654,
         "me_gusta": 9,
         "comentarios": 0,
         "compartidos": 4,
         "guardados": 1,
         "interacciones": 19,
-        "tasa_interaccion": 0.0638,
+        "tasa_interaccion": 0.0629,
         "tematicas": [],
         "tipos_hook": [
           "pregunta",
@@ -37,14 +81,14 @@
         "caption": "Puede caer hoy, puede caer mañana. Y tú comprando en otro lado 👀\n\nLa boleta N° 60.000 de Boticlick sale GRATIS 🧾\nNo hay que inscribirse ni hacer nada raro: compra lo de siempre y mira tu número.\n\n¿Te imaginas que le toque al que iba justo antes que tú? 😬\n\n⏳ Puede salir en cualquier momento… vamos contando en historias\n\n🔥 Etiqueta al que se moriría si gana otro\n🔥 Compártelo para que nadie diga “no sabía”\n\n📌 Premio hasta $50.000 · Solo +18 \n📍 Av. Brasil 532, Romeral\n\n#Boticlick #Romeral  #Chile",
         "permalink": "https://www.instagram.com/reel/Dg8uTKaxX0R/",
         "imagen": "media/p_ec2ae82e8e0c1ff2.webp",
-        "alcance": 216,
-        "visualizaciones": 337,
+        "alcance": 217,
+        "visualizaciones": 341,
         "me_gusta": 8,
         "comentarios": 0,
         "compartidos": 5,
         "guardados": 0,
         "interacciones": 19,
-        "tasa_interaccion": 0.088,
+        "tasa_interaccion": 0.0876,
         "tematicas": [
           "sorteo"
         ],
@@ -59,14 +103,14 @@
         "caption": "Todos tenemos un amigo que necesita leer esto. 😂\n\nMándaselo al tiro, a ver qué dice.\n\nAhí te la dejamos, no más. 👀\n\n📊Dato referencial: piscola con 50 ml de pisco de 35° y Coca Zero vs. una barra de proteína de 45 g.\n\n👉🏼El carrete parte en Boticlick 🔥🍻\n\n#Boticlick #Romeral #Piscola #Chile",
         "permalink": "https://www.instagram.com/p/Dgxrn4Nxnvk/",
         "imagen": "media/p_d7c28dd36eb12304.webp",
-        "alcance": 116,
-        "visualizaciones": 232,
+        "alcance": 119,
+        "visualizaciones": 240,
         "me_gusta": 3,
         "comentarios": 0,
         "compartidos": 1,
         "guardados": 0,
         "interacciones": 7,
-        "tasa_interaccion": 0.0603,
+        "tasa_interaccion": 0.0588,
         "tematicas": [
           "destilados",
           "cocteleria",
@@ -81,14 +125,14 @@
         "caption": "¡En este amigo secreto todos pueden participar! 🎁❤️\n\nEste 24 de diciembre sortearemos 4 cajas navideñas de alimentos entre nuestros vecinos de Romeral.\n\nSolo tienes que pasar por Boticlick y dejar tu cupón. Es completamente gratis y no necesitas comprar nada.\n\nComparte este video con tus amigos, vecinos y familiares. 🎄\n\n👉🏼Av. Brasil 532, #Romeral",
         "permalink": "https://www.instagram.com/reel/DgsZkqXTEAt/",
         "imagen": "media/p_40f46aa43515b485.webp",
-        "alcance": 287,
-        "visualizaciones": 378,
+        "alcance": 290,
+        "visualizaciones": 387,
         "me_gusta": 6,
         "comentarios": 1,
         "compartidos": 2,
         "guardados": 0,
         "interacciones": 13,
-        "tasa_interaccion": 0.0453,
+        "tasa_interaccion": 0.0448,
         "tematicas": [],
         "tipos_hook": []
       },
@@ -99,14 +143,14 @@
         "caption": "TENEMOS CUATRO AMIGOS SECRETOS Y AÚN NO SABEMOS SUS NOMBRES. 🎁\n\nEn nuestra primera Navidad en Romeral, quisimos celebrar de una manera especial y devolver un poquito de todo el cariño que hemos recibido desde que abrimos nuestras puertas.\n\nPor eso, esta Navidad regalaremos 4 cajas navideñas. \nSí, leíste bien 🙌🏽🎄🎅\n\nSolo tienes que venir a Boticlick y rellenar tu cupón. Participar es completamente gratis y no necesitas comprar nada.\n\n📅 El 24 de diciembre sortearemos las cuatro cajas y conoceremos a nuestros amigos secretos.\n\nY aunque sea un amigo secreto, queremos que todos se enteren. Comparte esta sorpresa con tus amigos, vecinos y familiares. ❤️\n\nCon mucho cariño,\nEquipo Boticlick. 🎄\n\nAv.Brasil 532, Romeral",
         "permalink": "https://www.instagram.com/p/DgqRilNz1V0/",
         "imagen": "media/p_b8284280c6898662.webp",
-        "alcance": 262,
-        "visualizaciones": 533,
+        "alcance": 264,
+        "visualizaciones": 539,
         "me_gusta": 12,
         "comentarios": 0,
         "compartidos": 3,
         "guardados": 0,
         "interacciones": 20,
-        "tasa_interaccion": 0.0763,
+        "tasa_interaccion": 0.0758,
         "tematicas": [
           "ocasion_evento"
         ],
@@ -119,14 +163,14 @@
         "caption": "Todo es cuestión de perspectiva. 😂🥦\n¡El carrete parte en Boticlick! 🍻\n📍 Av. Brasil 532, Romeral.",
         "permalink": "https://www.instagram.com/reel/DgkSm12zMrn/",
         "imagen": "media/p_dc664c91684d91dd.webp",
-        "alcance": 1626,
-        "visualizaciones": 2270,
+        "alcance": 1630,
+        "visualizaciones": 2274,
         "me_gusta": 46,
         "comentarios": 1,
         "compartidos": 20,
         "guardados": 4,
         "interacciones": 78,
-        "tasa_interaccion": 0.048,
+        "tasa_interaccion": 0.0479,
         "tematicas": [
           "ocasion_evento"
         ],
@@ -139,14 +183,14 @@
         "caption": "Ustedes hicieron este #Wrapped. ❤️👀\n\nMenos de seis meses y ya tenemos mucho que contar.\n\nGracias por hacernos parte de sus mejores panoramas. Y ojo, que recién estamos comenzando. 🍻🔥\n\n¡El carrete parte en #Boticlick!\n\n📍 Av. Brasil 532, #Romeral.",
         "permalink": "https://www.instagram.com/p/DgiYGEpGKWu/",
         "imagen": "media/p_5810b8465f931c24.webp",
-        "alcance": 192,
-        "visualizaciones": 629,
+        "alcance": 194,
+        "visualizaciones": 632,
         "me_gusta": 9,
         "comentarios": 2,
         "compartidos": 1,
         "guardados": 1,
         "interacciones": 17,
-        "tasa_interaccion": 0.0885,
+        "tasa_interaccion": 0.0876,
         "tematicas": [
           "ocasion_evento",
           "novedad"
@@ -162,14 +206,14 @@
         "caption": "Ganas de sumarnos al panorama no nos faltan, pero nos encanta ser parte de sus viernes. 🍻🙌\n\n¡El carrete parte en #Boticlick, con todo bien helado, como debe ser!🍻🥶\n\n📍 Av. Brasil 532, #Romeral. #chile",
         "permalink": "https://www.instagram.com/reel/Dgh8jIYTZkR/",
         "imagen": "media/p_44b435c3bb062c5f.webp",
-        "alcance": 1430,
-        "visualizaciones": 1810,
+        "alcance": 1432,
+        "visualizaciones": 1812,
         "me_gusta": 46,
         "comentarios": 2,
         "compartidos": 7,
         "guardados": 3,
         "interacciones": 64,
-        "tasa_interaccion": 0.0448,
+        "tasa_interaccion": 0.0447,
         "tematicas": [
           "ocasion_evento"
         ],
@@ -182,14 +226,14 @@
         "caption": "CON ESTE CALOR, ¿QUIÉN TIENE GANAS DE ESPERAR? 🥵\n\nLlegar, abrir y disfrutar.\n\nEn Boticlick, todo está bien frío. Como debe ser. 🧊 #romeral #chile #boticlick",
         "permalink": "https://www.instagram.com/reel/DgQeYS-zqfK/",
         "imagen": "media/p_606ace99114a0674.webp",
-        "alcance": 286,
-        "visualizaciones": 423,
+        "alcance": 287,
+        "visualizaciones": 425,
         "me_gusta": 7,
         "comentarios": 0,
         "compartidos": 1,
         "guardados": 0,
         "interacciones": 11,
-        "tasa_interaccion": 0.0385,
+        "tasa_interaccion": 0.0383,
         "tematicas": [],
         "tipos_hook": [
           "pregunta"
@@ -202,8 +246,8 @@
         "caption": "¿LE ACHUNTAMOS A LOS TEMAS O NOS FALTÓ ALGUNO? 😂🎶\n\nHasta un gin se nos coló por ahí. 👀\n\nEtiqueta a ese amigo que tiene su chela regalona.\n\nDistintos gustos, distintos temas, pero todo bien helado. ❄️\n\nComo debe ser.🍻😎\n\n#Boticlick #Romeral #Botillería #Chile",
         "permalink": "https://www.instagram.com/reel/DgP23OMx69G/",
         "imagen": "media/p_48d459ed3a747162.webp",
-        "alcance": 3850,
-        "visualizaciones": 4406,
+        "alcance": 3852,
+        "visualizaciones": 4408,
         "me_gusta": 100,
         "comentarios": 3,
         "compartidos": 141,
@@ -225,7 +269,7 @@
         "permalink": "https://www.instagram.com/reel/DgNjJtnTf1R/",
         "imagen": "media/p_8f9f09b4dd41b51b.webp",
         "alcance": 7814,
-        "visualizaciones": 9922,
+        "visualizaciones": 9924,
         "me_gusta": 176,
         "comentarios": 2,
         "compartidos": 226,
@@ -245,14 +289,14 @@
         "caption": "SIN PEGA, SIN MISIONES… PERO CON SED. 🎮🍻\n\nMichael, Franklin y Trevor terminaron dando vueltas por Romeral sin saber qué hacer.\n\nHasta que Trevor se aburrió y lanzó la pregunta que cambió todo. 😂\n\n📍 NUEVA MISIÓN DESBLOQUEADA:\nEncontrar una buena boti antes de que Trevor pierda la paciencia.\n\nY así llegaron a Boticlick. 🖤\n\n🏆 MISSION PASSED.\n\nAl final, la mejor misión no estaba en Los Santos, sino en Romeral.\n\nEl carrete parte en Boticlick. 🍻 #gta #botilleria",
         "permalink": "https://www.instagram.com/reel/Df-TVVxTVXA/",
         "imagen": "media/p_daa05e0dd60a5a81.webp",
-        "alcance": 809,
-        "visualizaciones": 1106,
+        "alcance": 810,
+        "visualizaciones": 1108,
         "me_gusta": 34,
         "comentarios": 1,
         "compartidos": 2,
         "guardados": 1,
         "interacciones": 44,
-        "tasa_interaccion": 0.0544,
+        "tasa_interaccion": 0.0543,
         "tematicas": [
           "ocasion_evento",
           "novedad"
@@ -268,14 +312,14 @@
         "caption": "ACÁ NO COMPRAS PARA ENFRIAR. COMPRAS PARA DISFRUTAR. 👀🧊\n\nNada de llegar a casa y esperar horas a que se enfríe.\n\nEn Boticlick todo está bien helado, como debe ser. 🥶😎",
         "permalink": "https://www.instagram.com/p/Df266FYlCaI/",
         "imagen": "media/p_ade0eb0b07d994d0.webp",
-        "alcance": 182,
-        "visualizaciones": 388,
+        "alcance": 184,
+        "visualizaciones": 390,
         "me_gusta": 7,
         "comentarios": 0,
         "compartidos": 1,
         "guardados": 0,
         "interacciones": 13,
-        "tasa_interaccion": 0.0714,
+        "tasa_interaccion": 0.0707,
         "tematicas": [],
         "tipos_hook": [
           "intriga"
@@ -288,14 +332,14 @@
         "caption": "UNA MENTIRA MUY NUESTRA. 😂🖤\n\nHace tiempo que veníamos con esta idea dando vueltas y hoy por fin se hizo realidad.\n\n¡Llegaron nuestras primeras bolsas reutilizables! 🙌\n\nY no podíamos partir con otra frase que no fuera esta:\n\n“LA ÚLTIMA Y NOS VAMOS.” 🍻\n\nUna frase que más de alguno ha dicho… y pocos han cumplido. 😂\n\nEsta es nuestra primera edición, pero no será la última. Queremos seguir creando nuevas frases, con ese humor tan nuestro, para que cada bolsa tenga su propia historia.\n\nPorque en Boticlick queremos dejar más historias que residuos. ♻️\n\nBOTICLICK BAGS · EDICIÓN Nº 01\n\n🕖 ¡DESDE HOY A LAS 19:00 HRS DISPONIBLES EN BOTICLICK!\n\nLa primera de muchas. 🔥\n\n#Boticlick #Romeral #MásQueUnaBotillería",
         "permalink": "https://www.instagram.com/p/DfshfQwTLLN/",
         "imagen": "media/p_aceb1f08095f8431.webp",
-        "alcance": 193,
-        "visualizaciones": 388,
+        "alcance": 195,
+        "visualizaciones": 395,
         "me_gusta": 9,
         "comentarios": 0,
         "compartidos": 1,
         "guardados": 1,
         "interacciones": 13,
-        "tasa_interaccion": 0.0674,
+        "tasa_interaccion": 0.0667,
         "tematicas": [
           "novedad"
         ],
@@ -308,14 +352,14 @@
         "caption": "HASTA SERVIRLA SE SIENTE ÉPICO. 🎬🧊\n\nCon este calor, escuchar cómo cae al vaso ya te da una sed… 😂🥵\n\nMenos mal que en Boticlick las tenemos bien frías, listas para llevar. 🍻\n\n📍 Av. Brasil 532, Romeral",
         "permalink": "https://www.instagram.com/reel/Dfk6wa6TXME/",
         "imagen": "media/p_7bf4a8b19773ecb2.webp",
-        "alcance": 177,
-        "visualizaciones": 274,
+        "alcance": 179,
+        "visualizaciones": 276,
         "me_gusta": 7,
         "comentarios": 0,
         "compartidos": 0,
         "guardados": 1,
         "interacciones": 12,
-        "tasa_interaccion": 0.0678,
+        "tasa_interaccion": 0.067,
         "tematicas": [],
         "tipos_hook": []
       },
@@ -326,14 +370,14 @@
         "caption": "QUEREMOS DEJAR MÁS HISTORIAS QUE RESIDUOS. 🌱\n\nHace tiempo queríamos dar este paso.\n\nLo pensamos, lo replanteamos y encontramos una forma de hacerlo pensando también en el lugar que compartimos.\n\nPorque queremos seguir siendo parte de sus mejores momentos, pero también aportar, a nuestra manera, al cuidado de nuestro entorno.\n\nMUY PRONTO. 🖤♻️",
         "permalink": "https://www.instagram.com/p/DfaDzAkEYGA/",
         "imagen": "media/p_0da267e3811a4c23.webp",
-        "alcance": 171,
-        "visualizaciones": 451,
+        "alcance": 173,
+        "visualizaciones": 453,
         "me_gusta": 9,
         "comentarios": 0,
         "compartidos": 1,
         "guardados": 0,
         "interacciones": 14,
-        "tasa_interaccion": 0.0819,
+        "tasa_interaccion": 0.0809,
         "tematicas": [],
         "tipos_hook": []
       },
@@ -344,14 +388,14 @@
         "caption": "TODO PARTIÓ CON UNA IDEA…Y ROMERAL NOS SORPRENDIÓ. 👻🎃💀❤️\n\nLo que imaginamos como una noche diferente en Boticlick terminó superando todas nuestras expectativas.\n\nNuestra botillería se llenó de niños, adultos, familias y disfraces increíbles. Entre decoraciones, personajes, fotos y muchas sonrisas, vivimos algo que jamás imaginamos ver en una boti. 👻\n\nUNA NOCHE QUE NO VAMOS A OLVIDAR. ❤️\n\nGracias a cada persona que llegó, participó y fue parte de esta experiencia.\n\nPorque en Boticlick queremos que venir a la boti sea mucho más que venir a comprar.\n\nNos vemos en Boticlick\n📍 Av. Brasil 532, Romeral\n\n#Boticlick #Romeral #Halloween #chile",
         "permalink": "https://www.instagram.com/reel/DfNnKo0TtqU/",
         "imagen": "media/p_78e05bcdddfe312d.webp",
-        "alcance": 547,
-        "visualizaciones": 929,
+        "alcance": 548,
+        "visualizaciones": 931,
         "me_gusta": 23,
         "comentarios": 2,
         "compartidos": 13,
         "guardados": 3,
         "interacciones": 48,
-        "tasa_interaccion": 0.0878,
+        "tasa_interaccion": 0.0876,
         "tematicas": [
           "ocasion_evento",
           "novedad"
@@ -368,7 +412,7 @@
         "permalink": "https://www.instagram.com/reel/DfH3yQnz_CF/",
         "imagen": "media/p_e87628711ca0f19f.webp",
         "alcance": 473,
-        "visualizaciones": 700,
+        "visualizaciones": 701,
         "me_gusta": 13,
         "comentarios": 2,
         "compartidos": 2,
@@ -390,7 +434,7 @@
         "permalink": "https://www.instagram.com/reel/DfAwY0izpIL/",
         "imagen": "media/p_aade23287b6bdc22.webp",
         "alcance": 1434,
-        "visualizaciones": 1726,
+        "visualizaciones": 1727,
         "me_gusta": 21,
         "comentarios": 1,
         "compartidos": 1,
@@ -414,7 +458,7 @@
         "permalink": "https://www.instagram.com/reel/De2FLVLTx7M/",
         "imagen": "media/p_4a0a17286b616c05.webp",
         "alcance": 846,
-        "visualizaciones": 1129,
+        "visualizaciones": 1130,
         "me_gusta": 18,
         "comentarios": 0,
         "compartidos": 2,
@@ -433,14 +477,14 @@
         "caption": "CUANDO EL SISTEMA SE PEGA JUSTO CUANDO SE LLENA LA BOTI. 💀😂\n\nY uno apretando el mismo botón 20 veces, esperando que ocurra un milagro. 🤣\n\nPor suerte, las ganas de atenderlos nunca se nos pegan. 🍻\n\nPD: El carrete parte en Boticlick.🔥\n\n📍 Av. Brasil 532, #Romeral",
         "permalink": "https://www.instagram.com/p/DemrdwbTbyF/",
         "imagen": "media/p_0d90ef892e101041.webp",
-        "alcance": 197,
-        "visualizaciones": 420,
+        "alcance": 198,
+        "visualizaciones": 422,
         "me_gusta": 11,
         "comentarios": 3,
         "compartidos": 0,
         "guardados": 0,
         "interacciones": 18,
-        "tasa_interaccion": 0.0914,
+        "tasa_interaccion": 0.0909,
         "tematicas": [
           "ocasion_evento"
         ],
@@ -453,14 +497,14 @@
         "caption": "MIENTRAS TÚ SIGUES PASANDO DE LARGO, OTROS YA ESTÁN VIVIENDO LA EXPERIENCIA. 👀💀\n\nBuenas promos, tus productos favoritos, buena onda y una energía que hace diferente cada visita.\n\nPorque aquí no se trata solo de comprar. Se trata de vivir una experiencia diferente, donde hasta una visita rápida puede terminar en una historia que contar. \n\nÉl 🐕ya se atrevió a entrar… ¿y tú, vas a seguir mirando desde afuera? 👀👻\n\n📍 Av. Brasil 532, Romeral",
         "permalink": "https://www.instagram.com/reel/DeXGwrGzHas/",
         "imagen": "media/p_eab49ed1b4e413d0.webp",
-        "alcance": 826468,
-        "visualizaciones": 958936,
-        "me_gusta": 98773,
-        "comentarios": 1170,
-        "compartidos": 26752,
-        "guardados": 4103,
-        "interacciones": 133850,
-        "tasa_interaccion": 0.162,
+        "alcance": 827174,
+        "visualizaciones": 959836,
+        "me_gusta": 98830,
+        "comentarios": 1174,
+        "compartidos": 26768,
+        "guardados": 4110,
+        "interacciones": 133934,
+        "tasa_interaccion": 0.1619,
         "tematicas": [
           "promocion"
         ],
@@ -476,7 +520,7 @@
         "permalink": "https://www.instagram.com/reel/DeH_C_8TGsZ/",
         "imagen": "media/p_4ab98f5e09d1cb3e.webp",
         "alcance": 1450,
-        "visualizaciones": 2049,
+        "visualizaciones": 2050,
         "me_gusta": 33,
         "comentarios": 1,
         "compartidos": 2,
@@ -498,7 +542,7 @@
         "permalink": "https://www.instagram.com/reel/DeAIOcEzr04/",
         "imagen": "media/p_de6ef325f50ae93b.webp",
         "alcance": 1394,
-        "visualizaciones": 1888,
+        "visualizaciones": 1889,
         "me_gusta": 22,
         "comentarios": 5,
         "compartidos": 3,
@@ -515,14 +559,14 @@
         "caption": "ÚLTIMAMENTE SE LE VE BASTANTE POR ACÁ. 👀\nNo sabemos qué busca.\nPero parece que cada vez se siente más cómodo en Boticlick.\n\nPASA POR LA BOTI…A VER SI TÚ TAMBIÉN LO VES.👀\nSI NO LO VES, NO SIGNIFICA QUE NO ESTÉ. 😵‍💫 \n\n📍 Av. Brasil 532, Romeral",
         "permalink": "https://www.instagram.com/p/Dd9mDq6FDAK/",
         "imagen": "media/p_382bba110281c465.webp",
-        "alcance": 334,
-        "visualizaciones": 822,
+        "alcance": 335,
+        "visualizaciones": 823,
         "me_gusta": 18,
         "comentarios": 0,
         "compartidos": 1,
         "guardados": 0,
         "interacciones": 22,
-        "tasa_interaccion": 0.0659,
+        "tasa_interaccion": 0.0657,
         "tematicas": [],
         "tipos_hook": [
           "intriga"
@@ -535,39 +579,16 @@
         "caption": "TODO CARRETE NECESITA UN PUNTO DE PARTIDA. 👀\n\nY los que saben, ya saben dónde empezar. 😏\n\n🗣️Nos juntamos en Boticlick. 🍻\n\n📍 Av. Brasil 532, Romeral",
         "permalink": "https://www.instagram.com/p/Ddt9By0Tmm3/",
         "imagen": "media/p_a1352dced47eb8d2.webp",
-        "alcance": 255,
-        "visualizaciones": 554,
+        "alcance": 256,
+        "visualizaciones": 555,
         "me_gusta": 8,
         "comentarios": 2,
         "compartidos": 0,
         "guardados": 0,
         "interacciones": 13,
-        "tasa_interaccion": 0.051,
+        "tasa_interaccion": 0.0508,
         "tematicas": [
           "ocasion_evento"
-        ],
-        "tipos_hook": [
-          "intriga"
-        ]
-      },
-      {
-        "id": "p_f1b18a8143bdf92e",
-        "fecha": "2026-09-22",
-        "formato": "reel",
-        "caption": "QUERÍAMOS AGRADECERLES… Y CREEMOS QUE ESTE VIDEO LO EXPLICA MEJOR. ❤️\n\nPorque una cosa es hacer concursos, tirar promos y preparar sorpresas…\n\ny otra muy distinta es que ustedes se sumen con estas ganas. 🔥\n\nParticiparon, celebraron, se rieron, nos eligieron y algunos hasta terminaron bailando. 🕺😅\n\nEste video es solo un pedacito de todo lo que vivimos juntos estos días.\n\nGracias por la confianza, por el cariño y, sobre todo, por la buena onda de siempre.❤️\n\nNosotros seguiremos inventando motivos para encontrarnos. 🍻❤️\n\nNos vemos en @boticlick.cl \n📍 Av. Brasil 532, Romeral",
-        "permalink": "https://www.instagram.com/reel/DdmOTPhTN4c/",
-        "imagen": "media/p_f1b18a8143bdf92e.webp",
-        "alcance": 1161,
-        "visualizaciones": 1520,
-        "me_gusta": 32,
-        "comentarios": 1,
-        "compartidos": 0,
-        "guardados": 1,
-        "interacciones": 37,
-        "tasa_interaccion": 0.0319,
-        "tematicas": [
-          "promocion",
-          "sorteo"
         ],
         "tipos_hook": [
           "intriga"
@@ -577,17 +598,17 @@
     "metricas_disponibles": [
       {
         "tipo_contenido": "CAROUSEL_ALBUM/FEED",
-        "publicaciones": 4,
+        "publicaciones": 5,
         "metricas_sin_dato": []
       },
       {
         "tipo_contenido": "IMAGE/FEED",
-        "publicaciones": 6,
+        "publicaciones": 7,
         "metricas_sin_dato": []
       },
       {
         "tipo_contenido": "VIDEO/REELS",
-        "publicaciones": 17,
+        "publicaciones": 16,
         "metricas_sin_dato": []
       }
     ],
@@ -595,7 +616,7 @@
       "alcance": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 826468,
+          "valor": 827174,
           "posicion": 1
         },
         {
@@ -605,12 +626,12 @@
         },
         {
           "id": "p_48d459ed3a747162",
-          "valor": 3850,
+          "valor": 3852,
           "posicion": 3
         },
         {
           "id": "p_dc664c91684d91dd",
-          "valor": 1626,
+          "valor": 1630,
           "posicion": 4
         },
         {
@@ -625,7 +646,7 @@
         },
         {
           "id": "p_44b435c3bb062c5f",
-          "valor": 1430,
+          "valor": 1432,
           "posicion": 7
         },
         {
@@ -634,124 +655,124 @@
           "posicion": 8
         },
         {
-          "id": "p_f1b18a8143bdf92e",
-          "valor": 1161,
+          "id": "p_4a0a17286b616c05",
+          "valor": 846,
           "posicion": 9
         },
         {
-          "id": "p_4a0a17286b616c05",
-          "valor": 846,
+          "id": "p_daa05e0dd60a5a81",
+          "valor": 810,
           "posicion": 10
         }
       ],
       "visualizaciones": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 958936,
+          "valor": 959836,
           "posicion": 1
         },
         {
           "id": "p_8f9f09b4dd41b51b",
-          "valor": 9922,
+          "valor": 9924,
           "posicion": 2
         },
         {
           "id": "p_48d459ed3a747162",
-          "valor": 4406,
+          "valor": 4408,
           "posicion": 3
         },
         {
           "id": "p_dc664c91684d91dd",
-          "valor": 2270,
+          "valor": 2274,
           "posicion": 4
         },
         {
           "id": "p_4ab98f5e09d1cb3e",
-          "valor": 2049,
+          "valor": 2050,
           "posicion": 5
         },
         {
           "id": "p_de6ef325f50ae93b",
-          "valor": 1888,
+          "valor": 1889,
           "posicion": 6
         },
         {
           "id": "p_44b435c3bb062c5f",
-          "valor": 1810,
+          "valor": 1812,
           "posicion": 7
         },
         {
           "id": "p_aade23287b6bdc22",
-          "valor": 1726,
+          "valor": 1727,
           "posicion": 8
         },
         {
-          "id": "p_f1b18a8143bdf92e",
-          "valor": 1520,
+          "id": "p_4a0a17286b616c05",
+          "valor": 1130,
           "posicion": 9
         },
         {
-          "id": "p_4a0a17286b616c05",
-          "valor": 1129,
+          "id": "p_daa05e0dd60a5a81",
+          "valor": 1108,
           "posicion": 10
         }
       ],
       "tasa_interaccion": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 0.162,
+          "valor": 0.1619,
           "posicion": 1
         },
         {
-          "id": "p_0d90ef892e101041",
-          "valor": 0.0914,
+          "id": "p_9075f250ea58220d",
+          "valor": 0.1095,
           "posicion": 2
         },
         {
-          "id": "p_5810b8465f931c24",
-          "valor": 0.0885,
+          "id": "p_5c3370a2179f4350",
+          "valor": 0.1057,
           "posicion": 3
         },
         {
-          "id": "p_ec2ae82e8e0c1ff2",
-          "valor": 0.088,
+          "id": "p_0d90ef892e101041",
+          "valor": 0.0909,
           "posicion": 4
         },
         {
-          "id": "p_78e05bcdddfe312d",
-          "valor": 0.0878,
+          "id": "p_5810b8465f931c24",
+          "valor": 0.0876,
           "posicion": 5
         },
         {
-          "id": "p_0da267e3811a4c23",
-          "valor": 0.0819,
+          "id": "p_78e05bcdddfe312d",
+          "valor": 0.0876,
           "posicion": 6
         },
         {
-          "id": "p_b8284280c6898662",
-          "valor": 0.0763,
+          "id": "p_ec2ae82e8e0c1ff2",
+          "valor": 0.0876,
           "posicion": 7
         },
         {
-          "id": "p_ade0eb0b07d994d0",
-          "valor": 0.0714,
+          "id": "p_0da267e3811a4c23",
+          "valor": 0.0809,
           "posicion": 8
         },
         {
-          "id": "p_48d459ed3a747162",
-          "valor": 0.0691,
+          "id": "p_b8284280c6898662",
+          "valor": 0.0758,
           "posicion": 9
         },
         {
-          "id": "p_7bf4a8b19773ecb2",
-          "valor": 0.0678,
+          "id": "p_ade0eb0b07d994d0",
+          "valor": 0.0707,
           "posicion": 10
         }
       ],
       "compartidos": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 26752,
+          "valor": 26768,
           "posicion": 1
         },
         {
@@ -803,7 +824,7 @@
       "guardados": [
         {
           "id": "p_eab49ed1b4e413d0",
-          "valor": 4103,
+          "valor": 4110,
           "posicion": 1
         },
         {
@@ -858,30 +879,30 @@
         "formato": [
           {
             "grupo": "reel",
-            "n": 17,
-            "mediana_alcance": 1161,
-            "mediana_visualizaciones": 1520,
-            "mediana_tasa_interaccion": 0.0465,
-            "mediana_compartidos": 2,
-            "mediana_guardados": 1
+            "n": 16,
+            "mediana_alcance": 1120.0,
+            "mediana_visualizaciones": 1428.5,
+            "mediana_tasa_interaccion": 0.0472,
+            "mediana_compartidos": 2.5,
+            "mediana_guardados": 1.0
           },
           {
             "grupo": "imagen",
-            "n": 6,
-            "mediana_alcance": 226.0,
-            "mediana_visualizaciones": 476.5,
-            "mediana_tasa_interaccion": 0.0656,
-            "mediana_compartidos": 1.0,
-            "mediana_guardados": 0.0
+            "n": 7,
+            "mediana_alcance": 201,
+            "mediana_visualizaciones": 470,
+            "mediana_tasa_interaccion": 0.0667,
+            "mediana_compartidos": 1,
+            "mediana_guardados": 0
           },
           {
             "grupo": "carrusel",
-            "n": 4,
-            "mediana_alcance": 187.0,
-            "mediana_visualizaciones": 540.0,
-            "mediana_tasa_interaccion": 0.0766,
-            "mediana_compartidos": 1.0,
-            "mediana_guardados": 0.0
+            "n": 5,
+            "mediana_alcance": 184,
+            "mediana_visualizaciones": 453,
+            "mediana_tasa_interaccion": 0.0809,
+            "mediana_compartidos": 1,
+            "mediana_guardados": 0
           }
         ],
         "dia_semana": [
@@ -889,62 +910,62 @@
             "grupo": "viernes",
             "n": 11,
             "mediana_alcance": 473,
-            "mediana_visualizaciones": 700,
-            "mediana_tasa_interaccion": 0.051,
+            "mediana_visualizaciones": 701,
+            "mediana_tasa_interaccion": 0.0508,
             "mediana_compartidos": 2,
             "mediana_guardados": 0
           },
           {
-            "grupo": "martes",
-            "n": 5,
-            "mediana_alcance": 287,
-            "mediana_visualizaciones": 388,
-            "mediana_tasa_interaccion": 0.0453,
-            "mediana_compartidos": 1,
-            "mediana_guardados": 0
+            "grupo": "lunes",
+            "n": 4,
+            "mediana_alcance": 240.5,
+            "mediana_visualizaciones": 440.0,
+            "mediana_tasa_interaccion": 0.0817,
+            "mediana_compartidos": 2.5,
+            "mediana_guardados": 0.0
           },
           {
-            "grupo": "lunes",
+            "grupo": "martes",
+            "n": 4,
+            "mediana_alcance": 237.0,
+            "mediana_visualizaciones": 388.5,
+            "mediana_tasa_interaccion": 0.0559,
+            "mediana_compartidos": 1.0,
+            "mediana_guardados": 0.0
+          },
+          {
+            "grupo": "domingo",
             "n": 3,
-            "mediana_alcance": 262,
-            "mediana_visualizaciones": 533,
-            "mediana_tasa_interaccion": 0.0763,
-            "mediana_compartidos": 3,
-            "mediana_guardados": 0
+            "mediana_alcance": 548,
+            "mediana_visualizaciones": 931,
+            "mediana_tasa_interaccion": 0.1095,
+            "mediana_compartidos": 13,
+            "mediana_guardados": 3
           },
           {
             "grupo": "jueves",
             "n": 3,
-            "mediana_alcance": 334,
-            "mediana_visualizaciones": 822,
-            "mediana_tasa_interaccion": 0.0603,
+            "mediana_alcance": 335,
+            "mediana_visualizaciones": 823,
+            "mediana_tasa_interaccion": 0.0588,
             "mediana_compartidos": 1,
             "mediana_guardados": 0
           },
           {
             "grupo": "sábado",
             "n": 2,
-            "mediana_alcance": 911.5,
-            "mediana_visualizaciones": 1345.0,
-            "mediana_tasa_interaccion": 0.0697,
+            "mediana_alcance": 914.0,
+            "mediana_visualizaciones": 1348.0,
+            "mediana_tasa_interaccion": 0.0694,
             "mediana_compartidos": 10.0,
             "mediana_guardados": 2.0
           },
           {
-            "grupo": "domingo",
-            "n": 2,
-            "mediana_alcance": 413507.5,
-            "mediana_visualizaciones": 479932.5,
-            "mediana_tasa_interaccion": 0.1249,
-            "mediana_compartidos": 13382.5,
-            "mediana_guardados": 2053.0
-          },
-          {
             "grupo": "miércoles",
             "n": 1,
-            "mediana_alcance": 298,
-            "mediana_visualizaciones": 641,
-            "mediana_tasa_interaccion": 0.0638,
+            "mediana_alcance": 302,
+            "mediana_visualizaciones": 654,
+            "mediana_tasa_interaccion": 0.0629,
             "mediana_compartidos": 4,
             "mediana_guardados": 1
           }
@@ -952,28 +973,28 @@
         "franja_horaria": [
           {
             "grupo": "tarde (12-19h)",
-            "n": 22,
-            "mediana_alcance": 310.5,
-            "mediana_visualizaciones": 664.5,
-            "mediana_tasa_interaccion": 0.0591,
-            "mediana_compartidos": 1.0,
-            "mediana_guardados": 0.0
+            "n": 23,
+            "mediana_alcance": 287,
+            "mediana_visualizaciones": 555,
+            "mediana_tasa_interaccion": 0.0657,
+            "mediana_compartidos": 2,
+            "mediana_guardados": 0
           },
           {
             "grupo": "mañana (6-12h)",
             "n": 3,
-            "mediana_alcance": 1626,
-            "mediana_visualizaciones": 2270,
-            "mediana_tasa_interaccion": 0.048,
+            "mediana_alcance": 1630,
+            "mediana_visualizaciones": 2274,
+            "mediana_tasa_interaccion": 0.0479,
             "mediana_compartidos": 20,
             "mediana_guardados": 4
           },
           {
             "grupo": "noche (19-6h)",
             "n": 2,
-            "mediana_alcance": 257.0,
-            "mediana_visualizaciones": 489.0,
-            "mediana_tasa_interaccion": 0.0759,
+            "mediana_alcance": 259.5,
+            "mediana_visualizaciones": 497.5,
+            "mediana_tasa_interaccion": 0.0752,
             "mediana_compartidos": 4.5,
             "mediana_guardados": 0.5
           }
@@ -982,63 +1003,63 @@
           {
             "grupo": "ocasion_evento",
             "n": 12,
-            "mediana_alcance": 510.0,
-            "mediana_visualizaciones": 814.5,
+            "mediana_alcance": 510.5,
+            "mediana_visualizaciones": 816.0,
             "mediana_tasa_interaccion": 0.0561,
             "mediana_compartidos": 2.0,
             "mediana_guardados": 0.5
           },
           {
             "grupo": "sin_tema_detectado",
-            "n": 8,
-            "mediana_alcance": 286.5,
-            "mediana_visualizaciones": 437.0,
-            "mediana_tasa_interaccion": 0.0648,
-            "mediana_compartidos": 1.0,
-            "mediana_guardados": 0.0
+            "n": 9,
+            "mediana_alcance": 287,
+            "mediana_visualizaciones": 425,
+            "mediana_tasa_interaccion": 0.0657,
+            "mediana_compartidos": 1,
+            "mediana_guardados": 0
           },
           {
             "grupo": "novedad",
             "n": 5,
-            "mediana_alcance": 547,
-            "mediana_visualizaciones": 929,
-            "mediana_tasa_interaccion": 0.0674,
+            "mediana_alcance": 548,
+            "mediana_visualizaciones": 931,
+            "mediana_tasa_interaccion": 0.0667,
             "mediana_compartidos": 1,
             "mediana_guardados": 1
           },
           {
             "grupo": "promocion",
-            "n": 4,
-            "mediana_alcance": 1297.5,
-            "mediana_visualizaciones": 1623.0,
-            "mediana_tasa_interaccion": 0.0307,
-            "mediana_compartidos": 1.5,
-            "mediana_guardados": 0.5
+            "n": 3,
+            "mediana_alcance": 1434,
+            "mediana_visualizaciones": 1727,
+            "mediana_tasa_interaccion": 0.0296,
+            "mediana_compartidos": 2,
+            "mediana_guardados": 0
           },
           {
             "grupo": "sorteo",
             "n": 2,
-            "mediana_alcance": 688.5,
-            "mediana_visualizaciones": 928.5,
-            "mediana_tasa_interaccion": 0.0599,
-            "mediana_compartidos": 2.5,
-            "mediana_guardados": 0.5
+            "mediana_alcance": 209.0,
+            "mediana_visualizaciones": 405.5,
+            "mediana_tasa_interaccion": 0.0985,
+            "mediana_compartidos": 3.5,
+            "mediana_guardados": 0.0
           },
           {
             "grupo": "destilados",
             "n": 2,
-            "mediana_alcance": 1983.0,
-            "mediana_visualizaciones": 2319.0,
-            "mediana_tasa_interaccion": 0.0647,
+            "mediana_alcance": 1985.5,
+            "mediana_visualizaciones": 2324.0,
+            "mediana_tasa_interaccion": 0.0639,
             "mediana_compartidos": 71.0,
             "mediana_guardados": 4.5
           },
           {
             "grupo": "cocteleria",
             "n": 1,
-            "mediana_alcance": 116,
-            "mediana_visualizaciones": 232,
-            "mediana_tasa_interaccion": 0.0603,
+            "mediana_alcance": 119,
+            "mediana_visualizaciones": 240,
+            "mediana_tasa_interaccion": 0.0588,
             "mediana_compartidos": 1,
             "mediana_guardados": 0
           },
@@ -1046,7 +1067,7 @@
             "grupo": "cerveza",
             "n": 1,
             "mediana_alcance": 7814,
-            "mediana_visualizaciones": 9922,
+            "mediana_visualizaciones": 9924,
             "mediana_tasa_interaccion": 0.0578,
             "mediana_compartidos": 226,
             "mediana_guardados": 14
@@ -1055,7 +1076,7 @@
             "grupo": "vino_espumante",
             "n": 1,
             "mediana_alcance": 1450,
-            "mediana_visualizaciones": 2049,
+            "mediana_visualizaciones": 2050,
             "mediana_tasa_interaccion": 0.0297,
             "mediana_compartidos": 2,
             "mediana_guardados": 2
@@ -1064,36 +1085,45 @@
         "tipo_hook": [
           {
             "grupo": "intriga",
-            "n": 12,
-            "mediana_alcance": 440.5,
-            "mediana_visualizaciones": 875.5,
-            "mediana_tasa_interaccion": 0.0648,
-            "mediana_compartidos": 1.5,
-            "mediana_guardados": 1.0
+            "n": 13,
+            "mediana_alcance": 302,
+            "mediana_visualizaciones": 654,
+            "mediana_tasa_interaccion": 0.0707,
+            "mediana_compartidos": 2,
+            "mediana_guardados": 0
           },
           {
             "grupo": "otro",
             "n": 12,
-            "mediana_alcance": 274.5,
-            "mediana_visualizaciones": 492.0,
-            "mediana_tasa_interaccion": 0.0591,
+            "mediana_alcance": 277.0,
+            "mediana_visualizaciones": 496.0,
+            "mediana_tasa_interaccion": 0.0583,
             "mediana_compartidos": 2.0,
             "mediana_guardados": 0.0
           },
           {
             "grupo": "pregunta",
-            "n": 3,
-            "mediana_alcance": 298,
-            "mediana_visualizaciones": 641,
-            "mediana_tasa_interaccion": 0.0638,
-            "mediana_compartidos": 4,
-            "mediana_guardados": 1
+            "n": 4,
+            "mediana_alcance": 294.5,
+            "mediana_visualizaciones": 562.0,
+            "mediana_tasa_interaccion": 0.066,
+            "mediana_compartidos": 3.0,
+            "mediana_guardados": 0.5
+          },
+          {
+            "grupo": "llamado_a_la_accion",
+            "n": 1,
+            "mediana_alcance": 201,
+            "mediana_visualizaciones": 470,
+            "mediana_tasa_interaccion": 0.1095,
+            "mediana_compartidos": 2,
+            "mediana_guardados": 0
           },
           {
             "grupo": "emoji_inicial",
             "n": 1,
             "mediana_alcance": 473,
-            "mediana_visualizaciones": 700,
+            "mediana_visualizaciones": 701,
             "mediana_tasa_interaccion": 0.0465,
             "mediana_compartidos": 2,
             "mediana_guardados": 0
@@ -1103,26 +1133,26 @@
           {
             "grupo": "medio (100-300)",
             "n": 15,
-            "mediana_alcance": 298,
-            "mediana_visualizaciones": 641,
-            "mediana_tasa_interaccion": 0.0603,
+            "mediana_alcance": 302,
+            "mediana_visualizaciones": 654,
+            "mediana_tasa_interaccion": 0.0588,
             "mediana_compartidos": 1,
             "mediana_guardados": 0
           },
           {
             "grupo": "largo (>300)",
-            "n": 10,
-            "mediana_alcance": 417.0,
-            "mediana_visualizaciones": 731.0,
-            "mediana_tasa_interaccion": 0.0718,
-            "mediana_compartidos": 2.0,
-            "mediana_guardados": 0.5
+            "n": 11,
+            "mediana_alcance": 264,
+            "mediana_visualizaciones": 470,
+            "mediana_tasa_interaccion": 0.0809,
+            "mediana_compartidos": 2,
+            "mediana_guardados": 0
           },
           {
             "grupo": "corto (<100)",
             "n": 2,
-            "mediana_alcance": 1538.0,
-            "mediana_visualizaciones": 2159.5,
+            "mediana_alcance": 1540.0,
+            "mediana_visualizaciones": 2162.0,
             "mediana_tasa_interaccion": 0.0388,
             "mediana_compartidos": 11.0,
             "mediana_guardados": 3.0
@@ -1132,23 +1162,23 @@
       "afirmaciones": [
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, el formato «reel» tiene mayor mediana de alcance (1.161, n=17) que «carrusel» (187, n=4)."
+          "texto": "En la muestra, el formato «reel» tiene mayor mediana de alcance (1.120, n=16) que «carrusel» (184, n=5)."
         },
         {
           "tipo": "hipotesis",
-          "texto": "Podría convenir priorizar el formato «reel» para alcance — muestra pequeña, validar con más publicaciones."
+          "texto": "Podría convenir priorizar el formato «reel» para alcance; correlación observada, no prueba causalidad."
         },
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, el formato «carrusel» tiene mayor mediana de tasa de interacción (7.7%, n=4) que «reel» (4.7%, n=17)."
+          "texto": "En la muestra, el formato «carrusel» tiene mayor mediana de tasa de interacción (8.1%, n=5) que «reel» (4.7%, n=16)."
         },
         {
           "tipo": "hipotesis",
-          "texto": "Podría convenir priorizar el formato «carrusel» para tasa de interacción — muestra pequeña, validar con más publicaciones."
+          "texto": "Podría convenir priorizar el formato «carrusel» para tasa de interacción; correlación observada, no prueba causalidad."
         },
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, la temática «destilados» tiene mayor mediana de alcance (1.983, n=2) que «sin_tema_detectado» (286, n=8)."
+          "texto": "En la muestra, la temática «destilados» tiene mayor mediana de alcance (1.986, n=2) que «sorteo» (209, n=2)."
         },
         {
           "tipo": "hipotesis",
@@ -1156,7 +1186,7 @@
         },
         {
           "tipo": "comprobado",
-          "texto": "En la muestra, la franja horaria «mañana (6-12h)» tiene mayor mediana de alcance (1.626, n=3) que «noche (19-6h)» (257, n=2)."
+          "texto": "En la muestra, la franja horaria «mañana (6-12h)» tiene mayor mediana de alcance (1.630, n=3) que «noche (19-6h)» (260, n=2)."
         },
         {
           "tipo": "hipotesis",
@@ -1189,7 +1219,7 @@
       "limitaciones": [
         "No se analizó visualmente el contenido de los videos ni de las imágenes: solo metadatos, portadas y captions.",
         "Las métricas por publicación son acumuladas desde su publicación: las más recientes tienen menos tiempo de exposición.",
-        "Muestra de 27 publicaciones; las diferencias entre grupos pequeños pueden ser azar."
+        "Muestra de 28 publicaciones; las diferencias entre grupos pequeños pueden ser azar."
       ]
     },
     "seguidores_diarios": [
@@ -7335,7 +7365,7 @@
         "perdidos": 1,
         "neto": 0,
         "total_estimado": 1221,
-        "estado": "provisional"
+        "estado": "completo"
       },
       {
         "fecha": "2026-12-19",
@@ -7343,6 +7373,14 @@
         "perdidos": 0,
         "neto": 3,
         "total_estimado": 1221,
+        "estado": "provisional"
+      },
+      {
+        "fecha": "2026-12-20",
+        "ganados": 3,
+        "perdidos": 0,
+        "neto": 3,
+        "total_estimado": 1224,
         "estado": "provisional"
       }
     ]
